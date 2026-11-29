@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Myva Studio – Video Editing as a Service</title>
+<title>MyVA Studio – Video Editing as a Service</title>
 <meta name="description" content="Send raw footage. Get finished Reels, Shorts and YouTube videos back, with captions and music. Monthly editing packages from $299.">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap" rel="stylesheet">
 <style>
 :root{
   --bg:#f5f4ee;--bg2:#ecebe3;--ink:#101014;--muted:#5d5d68;--line:#d9d8cf;
@@ -49,9 +50,10 @@ section{padding:84px 0}
 /* nav */
 nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 80%,transparent);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.logo{font-weight:800;font-size:19px;letter-spacing:-.02em;display:flex;align-items:center;gap:10px;text-decoration:none}
-.logo i{width:22px;height:22px;border-radius:6px;background:var(--accent);display:inline-block;position:relative}
-.logo i::after{content:"";position:absolute;left:9px;top:5px;border-left:8px solid var(--on-accent);border-top:6px solid transparent;border-bottom:6px solid transparent}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;background:#f7f4ee;border-radius:10px;padding:3px 14px 3px 8px}
+.logo{display:block;position:relative;width:80px;height:44px;overflow:hidden;flex:none}
+.logo img{position:absolute;left:-7px;top:-25px;width:94px;height:94px;max-width:none;mix-blend-mode:multiply}
+.brand .name{font:400 22px/1 'Instrument Serif',Georgia,serif;color:#5e554a}
 nav .links{display:flex;gap:26px;align-items:center;font-size:15px;color:var(--muted)}
 nav .links a{text-decoration:none}
 nav .links a:hover{color:var(--ink)}
@@ -206,7 +208,7 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:14px;display:flex;justif
 <body>
 
 <nav><div class="wrap">
-  <a class="logo" href="#top"><i></i>Myva Studio</a>
+  <a class="brand" href="/" aria-label="MyVA Studio home"><span class="logo"><img src="https://myva.in/wp-content/uploads/2023/11/cropped-New-Marketing-Kit-4.png" alt="MyVA" width="94" height="94"></span><span class="name">Studio</span></a>
   <div class="links"><a href="#what">What you get</a><a href="#pricing">Pricing</a><a href="#honest">Limits</a><a href="#how">How it works</a><a href="#faq">FAQ</a><a class="btn" href="#contact">Free sample</a></div>
 </div></nav>
 
@@ -373,7 +375,7 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:14px;display:flex;justif
 </div></section>
 </main>
 
-<div class="wrap"><footer><span>© Myva Studio</span><span>All prices in USD · We never store card details</span></footer></div>
+<div class="wrap"><footer><span>© MyVA Studio</span><span>All prices in USD · We never store card details</span></footer></div>
 
 <script>
 (function(){
