@@ -131,6 +131,19 @@ header{position:sticky;top:0;z-index:30;background:rgba(250,249,246,.9);backdrop
 .panel p{margin:18px auto 0;max-width:34rem;font-size:19px;color:#dbe6fb}
 .panel .go{justify-content:center;margin-top:30px}
 .panel .meta{margin-top:22px;font-size:15px;color:#dbe6fb}.panel .meta a{color:#fff;font-weight:600}
+
+.say{background:var(--blue-soft);border-block:1px solid var(--hair)}
+.say .grid{display:grid;grid-template-columns:7fr 5fr;gap:56px;align-items:start}
+.say blockquote{margin:0}
+.say .big{font:700 clamp(28px,3.6vw,46px)/1.12 var(--display);letter-spacing:-.03em;color:var(--ink)}
+.say .more{margin-top:18px;font-size:18px;line-height:28px;color:var(--ink-2);max-width:40rem}
+.say figcaption{margin-top:22px;font-size:16px;color:var(--ink-2)}
+.say figcaption b{color:var(--ink);font-weight:600}
+.say figcaption a{color:var(--blue);font-weight:600}
+.say aside{background:#fff;border-radius:18px;padding:26px 28px;box-shadow:0 0 0 1px var(--hair)}
+.say aside p{font-size:17px;line-height:26px;color:var(--ink-2)}
+.say aside figcaption{margin-top:14px}
+@media (max-width:900px){.say .grid{grid-template-columns:1fr;gap:32px}}
 footer{border-top:1px solid var(--hair);padding:24px 0 96px;font-size:14px;color:var(--ink-3)}
 .foot{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}.foot a{color:var(--ink-2)}
 .sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:none}
@@ -192,6 +205,16 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 <article class="proj"><a class="shot" href="https://myva.in/our-work/" rel="noopener"><img src="https://myva.in/wp-content/uploads/2026/08/ricardo-dashboard.jpg" alt="Real estate command center dashboard in Google Sheets" width="800" height="500" loading="lazy"></a><div class="body"><p class="kind">Business system</p><h3>A command center for a one-person brokerage · Real estate brokerage</h3><p>A Google Sheets system for commissions, expenses and profit, synced to the CRM with Apps Script.</p><span class="by">Built and delivered by MyVA Studio</span></div></article>
 <article class="proj"><a class="shot" href="https://bkmuu.in/" rel="noopener"><img src="https://myva.in/wp-content/uploads/2026/09/bkmuu-homepage.jpg" alt="BKMUU union website homepage" width="800" height="500" loading="lazy"></a><div class="body"><p class="kind">Website and IT support</p><h3>A national organization, online and reachable · BKMUU</h3><p>A website plus the domain, hosting and organizational email behind it, with ongoing technical support.</p><a class="visit" href="https://bkmuu.in/" rel="noopener">Visit the site →</a></div></article>
   </div>
+</div></section>
+
+<section class="say" id="reviews"><div class="wrap grid">
+  <figure><blockquote>
+    <p class="big">“He created an absolutely beautiful website for my bakery, and I honestly couldn’t be happier with the results!”</p>
+    <p class="more">“Rohan made the entire process so easy and stress-free. He took the time to explain every detail, patiently answered all my questions, and kept me informed every step of the way.”</p>
+  </blockquote>
+  <figcaption><b>Shal Eshni</b>, Fiji Wildflower Micro Bakery. <a href="https://www.facebook.com/profile.php?id=100090542427956&amp;sk=reviews" rel="noopener">Read the review on Facebook</a></figcaption></figure>
+  <aside><figure><blockquote><p>“He’s made the design experience a breeze. He’s quick to respond, very thoughtful about planning out the process, and delivers on time if not sooner.”</p></blockquote>
+  <figcaption><b>Sophia Elle</b>, client. <a href="https://www.facebook.com/profile.php?id=100090542427956&amp;sk=reviews" rel="noopener">Facebook review</a></figcaption></figure></aside>
 </div></section>
 
 <section id="services" class="what"><div class="wrap">
