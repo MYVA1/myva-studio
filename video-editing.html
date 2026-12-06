@@ -214,6 +214,13 @@ td:first-child{color:var(--text-2)}
 /* ---------- straight talk ---------- */
 .yn{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 @media(max-width:800px){.yn{grid-template-columns:1fr}}
+.terms{max-width:840px;background:var(--card);border:1px solid var(--hair);border-radius:16px;padding:26px 28px}
+.terms ol{list-style:none;counter-reset:t;margin:0;padding:0;display:grid;gap:14px}
+.terms li{counter-increment:t;display:grid;grid-template-columns:28px 1fr;gap:12px;color:var(--text-2)}
+.terms li::before{content:counter(t);width:28px;height:28px;border-radius:50%;background:var(--raised);color:var(--text);font-weight:700;font-size:14px;display:grid;place-items:center}
+.terms b{color:var(--text)}
+.terms .more{margin:16px 0 0;font-size:15px;color:var(--text-3)}
+
 .yn ul{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:12px}
 .yn li{display:flex;gap:12px}
 .yes li::before{content:"✓";color:var(--ok);font-weight:700}
@@ -423,15 +430,25 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
   </div>
 </div></section>
 
+<section id="terms" style="padding-top:20px"><div class="wrap">
+  <div class="sec-head rv"><h2>Simple terms</h2></div>
+  <div class="terms rv"><ol>
+    <li><span><b>First Reel is free.</b> If you do not like it, you owe nothing.</span></li>
+    <li><span><b>Cancel any time.</b> Monthly plans, no lock-in.</span></li>
+    <li><span><b>Refund.</b> Full refund if you cancel before we start work on your first paid month.</span></li>
+  </ol><p class="more">Revisions, delivery time and ownership are in the questions below.</p></div>
+</div></section>
+
 <section id="faq" style="padding-top:20px"><div class="wrap">
   <div class="sec-head rv"><h2>Questions</h2></div>
   <details><summary>How long can my raw footage be?</summary><p>Reels and Shorts come from clips up to about 3 minutes. Long-form edits come from footage up to roughly 60 minutes per video. Longer sources can be quoted separately.</p></details>
-  <details><summary>What counts as a revision?</summary><p>One round of change requests on a finished video: text fixes, trims, music swaps. A full re-edit from scratch counts as a new video.</p></details>
+  <details><summary>What counts as a revision?</summary><p>One round of change requests on a finished video: text fixes, trims, music swaps. Starter includes 1 round per video, Growth and Pro include 2. A full re-edit from scratch counts as a new video. </p></details>
   <details><summary>Which languages do you caption in?</summary><p>English or Spanish.</p></details>
-  <details><summary>What if I do not use all my videos this month?</summary><p>Unused videos do not roll over, so send footage early in the month.</p></details>
+  <details><summary>What if I do not use all my videos this month?</summary><p>Unused videos do not roll over to the next month, so send footage early.</p></details>
   <details><summary>Can you post the videos for me?</summary><p>Yes. Scheduled posting to Instagram, Facebook, TikTok, YouTube and Google Business Profile is included in all three plans, with your caption and hashtags. We ask for partner or manager access to your accounts, never your passwords. You can also download the finished video and post it yourself.</p></details>
-  <details><summary>Who owns the videos?</summary><p>You do. Your footage stays yours and the finished edits are yours to keep.</p></details>
-  <details><summary>Can I cancel?</summary><p>Yes. Plans are monthly with no lock-in. Cancel before your next billing date and you will not be charged again.</p></details>
+  <details><summary>Who owns the videos?</summary><p>You do. Your footage stays yours, and once paid the finished edits are yours to keep. We show your work in our portfolio only with your written permission.</p></details>
+  <details><summary>Can I cancel?</summary><p>Yes. Plans are monthly with no lock-in. Email us at least 7 days before your next billing date and you will not be charged again.</p></details>
+  <details><summary>Can I get a refund?</summary><p>The first Reel is free, so you risk nothing to try us. If you cancel before we start work on your first paid month, you get a full refund. Once we deliver a video, that month is not refundable, but you can cancel the next one.</p></details>
 </div></section>
 
 <section id="contact" style="padding-top:20px"><div class="wrap">
