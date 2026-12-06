@@ -2,29 +2,17 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="theme-color" content="#f6f3ec">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MyVA Studio – Video Editing as a Service</title>
 <meta name="description" content="Send raw footage. Get finished Reels, Shorts and YouTube videos back, with captions and music. Monthly editing packages from $299.">
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#f5f4ee;--bg2:#ecebe3;--ink:#101014;--muted:#5d5d68;--line:#d9d8cf;
-  --card:#ffffff;--accent:#5b3df5;--on-accent:#ffffff;
-  --c1:#2563eb;--c2:#e11d48;--c3:#059669;--warn:#d97706;--ok:#15803d;--no:#b91c1c;
-  --shadow:0 20px 50px -20px rgba(16,16,20,.25);
-}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){
-    --bg:#0a0a0f;--bg2:#12121a;--ink:#f4f4f8;--muted:#a3a3b5;--line:#25253300;
-    --line:#26263a;--card:#14141d;--accent:#c6ff3d;--on-accent:#0a0a0f;
-    --c1:#5b9bff;--c2:#ff5d7a;--c3:#34d399;--warn:#fbbf24;--ok:#4ade80;--no:#f87171;
-    --shadow:0 20px 60px -20px rgba(0,0,0,.8);
-  }
-}
-:root[data-theme="dark"]{
-  --bg:#0a0a0f;--bg2:#12121a;--ink:#f4f4f8;--muted:#a3a3b5;--line:#26263a;--card:#14141d;
-  --accent:#c6ff3d;--on-accent:#0a0a0f;--c1:#5b9bff;--c2:#ff5d7a;--c3:#34d399;--warn:#fbbf24;--ok:#4ade80;--no:#f87171;
-  --shadow:0 20px 60px -20px rgba(0,0,0,.8);
+  --bg:#f6f3ec;--bg2:#ece8de;--ink:#15171c;--muted:#5b5f69;--line:#dcd7ca;
+  --card:#fffdf8;--accent:#0f3fa6;--on-accent:#ffffff;
+  --c1:#0f3fa6;--c2:#b4452f;--c3:#2f7d5b;--warn:#b7791f;--ok:#2f7d5b;--no:#b4452f;
+  --shadow:0 18px 40px -22px rgba(21,23,28,.28);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -32,19 +20,19 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 ui-sans-serif,
 .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
 .wrap{max-width:1120px;margin:0 auto;padding:0 16px}
 a{color:inherit}
-.btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--on-accent);padding:14px 24px;border-radius:12px;text-decoration:none;font-weight:700;border:0;cursor:pointer;font-size:16px;transition:transform .15s}
-.btn:hover{transform:translateY(-2px)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--on-accent);padding:14px 24px;border-radius:8px;text-decoration:none;font-weight:600;border:0;cursor:pointer;font-size:16px;transition:transform .15s}
+.btn:hover{background:#0c3185}
 .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
-.eyebrow{font:600 12px/1 ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-h1,h2,h3{line-height:1.05;letter-spacing:-.03em;margin:0}
-h1{font-size:clamp(40px,7.2vw,84px);font-weight:800}
-h2{font-size:clamp(30px,4.6vw,54px);font-weight:800}
-h3{font-size:22px;font-weight:700;letter-spacing:-.01em;line-height:1.2}
+.eyebrow{font:600 14px/1.2 system-ui,sans-serif;color:var(--accent)}
+h1,h2,h3{line-height:1.08;margin:0;font-family:"Instrument Serif",Georgia,serif;font-weight:400;letter-spacing:-.01em}
+h1{font-size:clamp(44px,6.6vw,78px)}
+h2{font-size:clamp(34px,4.6vw,52px)}
+h3{font-size:26px}
 p{margin:0}
 .lead{font-size:clamp(18px,2.2vw,21px);color:var(--muted);max-width:560px}
 section{padding:84px 0}
 .sec-head{margin-bottom:40px;max-width:720px}
-.sec-head .eyebrow{display:block;margin-bottom:14px}
+.sec-head .eyebrow{font:600 14px/1.2 system-ui,sans-serif;color:var(--accent)}
 .sec-head p{margin-top:14px;color:var(--muted);font-size:19px}
 
 /* nav */
@@ -53,19 +41,19 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
 .logo{display:block;flex:none}
 .logo img{display:block;height:38px;width:auto}
-@media (prefers-color-scheme:light){.logo img{filter:brightness(0)}}
+.logo img{filter:brightness(0)}
 .brand .name{font:400 22px/1 'Instrument Serif',Georgia,serif;color:var(--ink)}
 nav .links{display:flex;gap:26px;align-items:center;font-size:15px;color:var(--muted)}
 nav .links a{text-decoration:none}
 nav .links a:hover{color:var(--ink)}
-nav .btn{padding:9px 16px;font-size:14px}
+nav .btn{padding:9px 16px;font-size:14px;white-space:nowrap}
 @media(max-width:760px){nav .links a:not(.btn){display:none}}
 
 /* hero */
 .hero{padding:56px 0 40px}
 .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
-.hero h1 em{font-style:normal;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--accent) 45%,transparent) 62%)}
+.hero h1 em{font-style:italic;color:var(--accent)}
 .hero .lead{margin:22px 0 30px}
 .hero .cta{display:flex;gap:12px;flex-wrap:wrap}
 .proof{display:flex;gap:22px;flex-wrap:wrap;margin-top:30px;color:var(--muted);font-size:14px}
@@ -111,8 +99,8 @@ nav .btn{padding:9px 16px;font-size:14px}
 /* three-step */
 .three{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 @media(max-width:800px){.three{grid-template-columns:1fr}}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
-.big-n{font:800 54px/1 ui-sans-serif,system-ui;color:var(--accent);margin-bottom:14px;-webkit-text-stroke:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:26px}
+.big-n{font:400 56px/1 "Instrument Serif",Georgia,serif;color:var(--accent);margin-bottom:14px;-webkit-text-stroke:0}
 :root:not([data-theme="dark"]) .big-n{color:var(--accent)}
 .card p{color:var(--muted);margin-top:8px;font-size:16px}
 
@@ -121,7 +109,7 @@ nav .btn{padding:9px 16px;font-size:14px}
 .bento .card{display:flex;flex-direction:column;gap:8px}
 .b-a{grid-column:span 3}.b-b{grid-column:span 3}.b-c{grid-column:span 2}.b-d{grid-column:span 2}.b-e{grid-column:span 2}
 @media(max-width:800px){.bento{grid-template-columns:1fr}.bento .card{grid-column:auto!important}}
-.chip{display:inline-block;font:600 11px ui-monospace,Menlo,monospace;padding:4px 10px;border-radius:99px;border:1px solid var(--line);color:var(--muted);margin:4px 4px 0 0}
+.chip{display:inline-block;font:500 13px system-ui,sans-serif;padding:4px 10px;border-radius:99px;border:1px solid var(--line);color:var(--muted);margin:4px 4px 0 0}
 .shorts{display:flex;gap:6px;margin-top:10px}
 .shorts i{flex:1;aspect-ratio:9/14;border-radius:8px;background:linear-gradient(160deg,var(--c1),var(--c2));opacity:.85}
 .shorts i:nth-child(2n){background:linear-gradient(160deg,var(--c3),var(--c1))}
@@ -133,11 +121,11 @@ nav .btn{padding:9px 16px;font-size:14px}
 @media(max-width:800px){.calc{grid-template-columns:1fr}}
 .calc label{display:flex;justify-content:space-between;font-weight:600;margin-top:18px}
 .calc label:first-child{margin-top:0}
-.calc output{font:700 18px ui-monospace,Menlo,monospace;color:var(--accent)}
+.calc output{font:700 18px system-ui,sans-serif;color:var(--accent)}
 :root:not([data-theme="dark"]) .calc output{color:var(--accent)}
 input[type=range]{width:100%;accent-color:var(--accent);margin:10px 0 0}
 .result{background:var(--bg2);border-radius:16px;padding:22px;display:flex;flex-direction:column;justify-content:center;gap:6px}
-.result .plan{font-size:34px;font-weight:800;letter-spacing:-.02em}
+.result .plan{font:400 40px/1.1 "Instrument Serif",Georgia,serif}
 .result .save{color:var(--ok);font-weight:600}
 .result .small{color:var(--muted);font-size:14px}
 
@@ -145,11 +133,11 @@ input[type=range]{width:100%;accent-color:var(--accent);margin:10px 0 0}
 .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch}
 @media(max-width:900px){.plans{grid-template-columns:1fr}}
 .plan{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px;display:flex;flex-direction:column;position:relative;transition:transform .2s,box-shadow .2s}
-.plan:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+
 .plan.hot{border:2px solid var(--accent)}
-.plan .tag{position:absolute;top:-13px;left:24px;background:var(--accent);color:var(--on-accent);font:700 12px ui-monospace,Menlo,monospace;padding:5px 12px;border-radius:99px}
+.plan .tag{position:absolute;top:-13px;left:24px;background:var(--accent);color:var(--on-accent);font:600 13px system-ui,sans-serif;padding:5px 12px;border-radius:99px}
 .plan .for{color:var(--muted);font-size:15px;margin:6px 0 16px;min-height:46px}
-.price{font-size:56px;font-weight:800;letter-spacing:-.04em;line-height:1}
+.price{font:400 64px/1 "Instrument Serif",Georgia,serif}
 .price small{font-size:16px;font-weight:500;color:var(--muted);letter-spacing:0}
 .plan ul{list-style:none;padding:0;margin:22px 0;display:flex;flex-direction:column;gap:11px;flex:1}
 .plan li{display:flex;gap:10px;font-size:16px}
@@ -168,7 +156,7 @@ input[type=range]{width:100%;accent-color:var(--accent);margin:10px 0 0}
 table{width:100%;border-collapse:collapse;min-width:560px;font-size:16px}
 th,td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--line)}
 tr:last-child td{border:0}
-th{font:600 12px ui-monospace,Menlo,monospace;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+th{font:600 14px system-ui,sans-serif;color:var(--muted)}
 td:first-child{color:var(--muted)}
 
 /* yes/no */
@@ -198,7 +186,7 @@ details p{margin-top:12px;color:var(--muted)}
 .final{text-align:center;background:var(--accent);color:var(--on-accent);border-radius:28px;padding:64px 20px}
 .final h2{max-width:760px;margin:0 auto 16px}
 .final p{max-width:520px;margin:0 auto 28px;opacity:.85;font-size:19px}
-.final .btn{background:var(--on-accent);color:var(--accent)}
+.final .btn{background:#fff;color:var(--accent)}.final .btn:hover{background:#eef2ff}
 footer{padding:36px 0 56px;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 .rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
@@ -214,6 +202,25 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:14px;display:flex;justif
 .sm-tall video{aspect-ratio:9/16}
 .sm figcaption{padding:12px 4px 2px;font-size:14px;color:var(--muted);line-height:1.5}
 .sm figcaption b{display:block;color:var(--ink);font-size:17px}
+
+.hero-reels{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:420px;justify-self:end;width:100%}
+.hero-reels figure{margin:0}
+.hero-reels video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;background:#000;box-shadow:var(--shadow)}
+.hero-reels figcaption{font-size:13px;color:var(--muted);padding:8px 2px 0;line-height:1.4}
+.hero-reels figure:nth-child(2){margin-top:34px}
+@media(max-width:900px){.hero-reels{justify-self:start;max-width:380px}}
+.shorts,.longbar{display:none}
+.b-d{grid-column:span 4!important}.b-e{grid-column:span 6!important;flex-direction:row!important;align-items:center;justify-content:space-between;gap:24px!important;background:var(--accent)!important;border-color:var(--accent)!important;color:#fff}
+.b-e p{color:#dbe5ff!important;margin:6px 0 0}.b-e .chip{border-color:#6f8fd8;color:#fff}
+.b-e>div:last-child{flex:none;max-width:46%}
+@media(max-width:800px){.b-e{flex-direction:column!important;align-items:flex-start!important}.b-e>div:last-child{max-width:none}}
+.final .alt{margin:18px auto 0;font-size:16px;opacity:.9}.final .alt b{font-weight:600}
+.final .next{list-style:none;counter-reset:n;display:flex;gap:18px;justify-content:center;flex-wrap:wrap;padding:0;margin:30px auto 0;max-width:820px;text-align:left;font-size:15px}
+.final .next li{counter-increment:n;flex:1 1 220px;background:rgba(255,255,255,.1);border-radius:10px;padding:14px 16px}
+.final .next li::before{content:counter(n)". ";font-weight:700}
+.sticky-cta{display:none}
+@media(max-width:760px){.sticky-cta{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:60}.sticky-cta .btn{width:100%;justify-content:center;box-shadow:0 10px 30px -8px rgba(15,63,166,.6)}body{padding-bottom:76px}}
+.proof b{font-weight:700}
 </style>
 </head>
 <body>
@@ -227,32 +234,17 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:14px;display:flex;justif
 <section class="hero"><div class="wrap">
   <div class="hero-grid">
     <div>
-      <span class="eyebrow">Video editing as a monthly service</span>
-      <h1 style="margin-top:18px">Send raw footage.<br>Get posts <em>ready to go live.</em></h1>
-      <p class="lead">We edit your Reels, Shorts and YouTube videos, add captions, music and thumbnails. You stop editing. You keep posting. Scheduled posting is coming soon.</p>
+      <h1>Send raw footage.<br>Get posts <em>ready to go live.</em></h1>
+      <p class="lead">We edit your Reels, Shorts and YouTube videos and add captions, music and thumbnails. A real person checks each one before it reaches you, and we can schedule it for you too. Plans start at $299 a month.</p>
       <div class="cta"><a class="btn" href="#contact">Get your first Reel free →</a><a class="btn ghost" href="#pricing">See pricing</a></div>
-      <div class="proof"><span><b>From $299</b> / month</span><span><b>24–48 h</b> delivery</span><span><b>Hindi · English · Hinglish</b> captions</span></div>
+      <div class="proof"><span><b>From $299</b> / month</span><span><b>24–48 h</b> delivery</span><span><b>English · Spanish</b> captions</span></div>
     </div>
-    <div class="phone-wrap">
-      <div class="phone" aria-hidden="true">
-        <div class="bar"><span></span></div>
-        <div class="who"><i></i>yourchannel</div>
-        <div class="cap" id="cap"></div>
-        <div class="music" id="eq"></div>
-      </div>
-      <small>Illustration of an edited Reel: captions and music are added for you.</small>
+    <div class="hero-reels">
+      <figure><video autoplay muted loop playsinline preload="auto" poster="sample-raw-vs-edited.jpg" src="sample-raw-vs-edited.mp4"></video><figcaption>Raw phone clip, edited. Sample made by us.</figcaption></figure>
+      <figure><video autoplay muted loop playsinline preload="auto" poster="sample-real-estate-reel.jpg" src="sample-real-estate-reel.mp4"></video><figcaption>Real estate reel. Sample made by us.</figcaption></figure>
     </div>
   </div>
 
-  <div class="tl rv" aria-label="Animation: silences are cut out of raw footage, captions and music are added">
-    <div class="tl-head mono"><span>YOUR RAW CLIP  →  FINISHED REEL</span><span id="timecode">00:00</span></div>
-    <div class="lane"><label>Raw</label><div class="track raw" id="raw"></div></div>
-    <div class="lane"><label>Edit</label><div class="track edit" id="edit"></div></div>
-    <div class="lane"><label>Captions</label><div class="track caps" id="caps"></div></div>
-    <div class="lane"><label>Music</label><div class="track mus" id="mus"></div></div>
-    <div class="playhead"></div>
-    <div class="tl-note"><span><b>Striped</b> = pauses, mistakes and filler we cut</span><span><b>Red pills</b> = captions</span><span><b>Green</b> = music and sound effects</span></div>
-  </div>
 </div></section>
 
 <section id="what"><div class="wrap">
@@ -260,8 +252,13 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:14px;display:flex;justif
   <div class="three">
     <div class="card rv"><div class="big-n">1</div><h3>You send</h3><p>Drop your raw clips in a shared Google Drive folder. Add a reference video if you like a particular style.</p></div>
     <div class="card rv"><div class="big-n">2</div><h3>We edit</h3><p>Cuts, captions, music, B-roll, thumbnails. A person checks every video before it reaches you.</p></div>
-    <div class="card rv"><div class="big-n">3</div><h3>You publish</h3><p>Approve it and download a finished video that is ready to post. Scheduled posting by us is coming soon.</p></div>
+    <div class="card rv"><div class="big-n">3</div><h3>We schedule</h3><p>You approve it. Then we schedule it to your accounts with its caption and hashtags, or you download it and post it yourself.</p></div>
   </div>
+</div></section>
+
+<section id="samples"><div class="wrap">
+  <div class="sec-head rv"><span class="eyebrow">Samples</span><h2>Watch what we make.</h2><p>Style samples made by us, not client work.</p></div>
+  <div class="sm-wide"><figure class="sm"><video controls playsinline preload="none" poster="sample-property-tour.jpg" src="sample-property-tour.mp4"></video><figcaption><b>Property tour · 45 sec</b>Stock footage from different properties.</figcaption></figure><figure class="sm"><video controls playsinline preload="none" poster="sample-studio-promo.jpg" src="sample-studio-promo.mp4"></video><figcaption><b>Studio promo · 44 sec</b>A made-up Reiki studio, with animated graphics.</figcaption></figure></div>
 </div></section>
 
 <section><div class="wrap">
@@ -270,15 +267,9 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:14px;display:flex;justif
     <div class="card b-a rv"><h3>Reels &amp; Shorts</h3><p style="color:var(--muted)">Punchy vertical videos with word-by-word captions, cuts, music and sound effects. Up to 60 seconds each.</p><div class="shorts"><i></i><i></i><i></i><i></i><i></i></div></div>
     <div class="card b-b rv"><h3>Long-form YouTube</h3><p style="color:var(--muted)">8–15 minute videos: tight cuts, B-roll, graphics, chapters and a click-worthy thumbnail.</p><div class="longbar"></div></div>
     <div class="card b-c rv"><h3>Repurposing</h3><p style="color:var(--muted)">One podcast or long video becomes 8–10 Shorts. Least effort for you, most reach.</p></div>
-    <div class="card b-d rv"><h3>Captions in your language</h3><p style="color:var(--muted)">Hindi, English or Hinglish, styled to match your brand.</p><div><span class="chip">हिन्दी</span><span class="chip">English</span><span class="chip">Hinglish</span></div></div>
-    <div class="card b-e rv"><h3>Scheduled posting · coming soon</h3><p style="color:var(--muted)">Instagram, Facebook, TikTok, YouTube and Google Business Profile.</p><div><span class="chip">Captions</span><span class="chip">Hashtags</span><span class="chip">Best time</span></div></div>
+    <div class="card b-d rv"><h3>Captions in your language</h3><p style="color:var(--muted)">English or Spanish, styled to match your brand.</p><div><span class="chip">English</span><span class="chip">Español</span></div></div>
+    <div class="card b-e rv"><h3>Scheduled posting, included</h3><p style="color:var(--muted)">We schedule your finished videos with caption and hashtags, in all three plans.</p><div><span class="chip">Instagram</span><span class="chip">Facebook</span><span class="chip">TikTok</span><span class="chip">YouTube</span><span class="chip">Google Business</span></div></div>
   </div>
-</div></section>
-
-<section id="samples"><div class="wrap">
-  <div class="sec-head rv"><span class="eyebrow">Samples</span><h2>Watch what we make.</h2><p>Style samples made by us, not client work.</p></div>
-  <div class="sm-wide"><figure class="sm"><video controls playsinline preload="none" poster="sample-property-tour.jpg" src="sample-property-tour.mp4"></video><figcaption><b>Property tour · 45 sec</b>Stock footage from different properties.</figcaption></figure><figure class="sm"><video controls playsinline preload="none" poster="sample-studio-promo.jpg" src="sample-studio-promo.mp4"></video><figcaption><b>Studio promo · 44 sec</b>A made-up Reiki studio, with animated graphics.</figcaption></figure></div>
-  <div class="sm-tall"><figure class="sm"><video controls playsinline preload="none" poster="sample-raw-vs-edited.jpg" src="sample-raw-vs-edited.mp4"></video><figcaption><b>Raw vs edited</b>One phone clip, before and after.</figcaption></figure><figure class="sm"><video controls playsinline preload="none" poster="sample-real-estate-reel.jpg" src="sample-real-estate-reel.mp4"></video><figcaption><b>Real estate reel</b>Animated titles on stock footage.</figcaption></figure></div>
 </div></section>
 
 <section id="pricing"><div class="wrap">
@@ -286,7 +277,7 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:14px;display:flex;justif
 
   <div class="calc rv">
     <div>
-      <label for="s1">Reels / Shorts per month <output id="o1">12</output></label>
+      <label for="s1">Reels or Shorts per month <output id="o1">12</output></label>
       <input type="range" id="s1" min="0" max="40" value="12">
       <label for="s2">Long YouTube videos per month <output id="o2">0</output></label>
       <input type="range" id="s2" min="0" max="10" value="0">
@@ -304,20 +295,20 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:14px;display:flex;justif
     <div class="plan rv">
       <h3>Starter</h3><div class="for">For creators who mainly post Reels and Shorts.</div>
       <div class="price">$299<small> / month</small></div>
-      <ul><li>12 Reels / Shorts</li><li>Captions, cuts, music &amp; effects</li><li>1 revision per video</li><li>48-hour delivery</li><li class="dim">No long-form videos</li><li class="dim">Scheduled posting: coming soon</li></ul>
+      <ul><li>12 Reels or Shorts</li><li>Captions, cuts, music &amp; effects</li><li>1 revision per video</li><li>48-hour delivery</li><li class="dim">No long-form videos</li><li>Scheduled posting included</li></ul>
       <a class="btn ghost" href="#contact">Start with Starter</a>
     </div>
     <div class="plan hot rv">
       <span class="tag">MOST POPULAR</span>
       <h3>Growth</h3><div class="for">Short-form plus regular long-form YouTube.</div>
       <div class="price">$699<small> / month</small></div>
-      <ul><li>20 Reels / Shorts</li><li>4 long videos (8–15 min)</li><li>Thumbnail for every long video</li><li>2 revisions per video</li><li>48-hour delivery</li><li class="dim">Scheduled posting: coming soon</li></ul>
+      <ul><li>20 Reels or Shorts</li><li>4 long videos (8–15 min)</li><li>Thumbnail for every long video</li><li>2 revisions per video</li><li>48-hour delivery</li><li>Scheduled posting included</li></ul>
       <a class="btn" href="#contact">Start with Growth</a>
     </div>
     <div class="plan rv">
       <h3>Pro</h3><div class="for">A full content engine with the fastest turnaround.</div>
       <div class="price">$1,299<small> / month</small></div>
-      <ul><li>30 Reels / Shorts</li><li>8 long videos (8–15 min)</li><li>Thumbnails, titles &amp; descriptions</li><li>2 revisions per video</li><li>24-hour delivery</li><li class="dim">Scheduled posting: coming soon</li></ul>
+      <ul><li>30 Reels or Shorts</li><li>8 long videos (8–15 min)</li><li>Thumbnails, titles &amp; descriptions</li><li>2 revisions per video</li><li>24-hour delivery</li><li>Scheduled posting included</li></ul>
       <a class="btn ghost" href="#contact">Start with Pro</a>
     </div>
   </div>
@@ -330,13 +321,13 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:14px;display:flex;justif
   <div class="scroll rv" style="margin-top:28px"><table>
     <tr><th></th><th>Starter</th><th>Growth</th><th>Pro</th></tr>
     <tr><td>Price / month</td><td>$299</td><td>$699</td><td>$1,299</td></tr>
-    <tr><td>Reels / Shorts</td><td>12</td><td>20</td><td>30</td></tr>
+    <tr><td>Reels or Shorts</td><td>12</td><td>20</td><td>30</td></tr>
     <tr><td>Long videos</td><td>–</td><td>4</td><td>8</td></tr>
     <tr><td>Thumbnails</td><td>–</td><td>Long videos</td><td>Long videos</td></tr>
     <tr><td>Titles &amp; descriptions</td><td>–</td><td>–</td><td>Yes</td></tr>
     <tr><td>Revisions per video</td><td>1</td><td>2</td><td>2</td></tr>
     <tr><td>Delivery</td><td>48 hours</td><td>48 hours</td><td>24 hours</td></tr>
-    <tr><td>Scheduled posting</td><td>Coming soon</td><td>Coming soon</td><td>Coming soon</td></tr>
+    <tr><td>Scheduled posting</td><td>Included</td><td>Included</td><td>Included</td></tr>
   </table></div>
 </div></section>
 
@@ -345,19 +336,18 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:14px;display:flex;justif
   <div class="yn">
     <div class="card yes rv"><h3>We do</h3><ul>
       <li>Cut raw footage, removing silences and filler words</li>
-      <li>Captions in Hindi, English or Hinglish</li>
+      <li>Captions in English or Spanish</li>
       <li>Motion graphics, B-roll and stock footage</li>
       <li>Music and sound effects</li>
       <li>Turn one long video or podcast into many Shorts</li>
       <li>Thumbnails for long-form videos</li>
       <li>Faceless videos from scratch, from your script or topic</li>
-      <li>Coming soon: scheduled posting to Instagram, Facebook, TikTok, YouTube and Google Business Profile</li></ul></div>
+      <li>Schedule posts to Instagram, Facebook, TikTok, YouTube and Google Business Profile, in every plan</li></ul></div>
     <div class="card nope rv"><h3>We don't</h3><ul>
       <li>Wedding films or other cinematic work</li>
       <li>Heavy colour grading or VFX</li>
       <li>Unlimited revisions. Each plan has a set number</li>
       <li>Film or shoot for you</li>
-      <li>Post to your accounts yet. Scheduled posting is coming soon</li>
       <li>Promise views, followers or sales. We make the content; results depend on your audience</li></ul></div>
   </div>
 </div></section>
@@ -369,8 +359,13 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:14px;display:flex;justif
     <div class="step rv"><div class="dot">2</div><div><h3>Share your footage</h3><p>Upload to a shared Google Drive folder, with a reference video if you have one.</p></div></div>
     <div class="step rv"><div class="dot">3</div><div><h3>We edit and check</h3><p>Every video is reviewed by a person before delivery, within 24–48 hours.</p></div></div>
     <div class="step rv"><div class="dot">4</div><div><h3>You review</h3><p>Ask for changes within your plan's revision limit, or approve.</p></div></div>
-    <div class="step rv"><div class="dot">5</div><div><h3>You post it</h3><p>Download the approved video and publish it. We never ask for your social media passwords.</p></div></div>
+    <div class="step rv"><div class="dot">5</div><div><h3>We schedule it, or you post it</h3><p>Approve the video and we schedule it with its caption and hashtags. Prefer to post yourself? Download it instead.</p></div></div>
   </div>
+</div></section>
+
+<section id="who"><div class="wrap">
+  <div class="sec-head rv"><span class="eyebrow">Who you are working with</span><h2>A small studio, not a faceless marketplace.</h2></div>
+  <div class="card rv" style="max-width:820px"><p style="color:var(--ink);font-size:18px">MyVA Studio is part of MyVA, a virtual assistant company. We also design websites and online stores for small businesses, and we edit video the same way: a person checks every video before it reaches you, and you can write to us directly.</p><p style="margin-top:14px"><a href="/#work" style="color:var(--accent);font-weight:600">See websites and stores we built for real clients →</a></p></div>
 </div></section>
 
 <section id="faq"><div class="wrap">
@@ -378,7 +373,7 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:14px;display:flex;justif
   <details><summary>How long can my raw footage be?</summary><p>Reels and Shorts come from clips up to about 3 minutes. Long-form edits come from footage up to roughly 60 minutes per video. Longer sources can be quoted separately.</p></details>
   <details><summary>What counts as a revision?</summary><p>One round of change requests on a finished video: text fixes, trims, music swaps. A full re-edit from scratch counts as a new video.</p></details>
   <details><summary>What if I don't use all my videos this month?</summary><p>Unused videos don't roll over, so send footage early in the month.</p></details>
-  <details><summary>Can you post the videos for me?</summary><p>Not yet. Scheduled posting to Instagram, Facebook, TikTok, YouTube and Google Business Profile is coming soon. Until then you receive finished videos ready to upload.</p></details>
+  <details><summary>Can you post the videos for me?</summary><p>Yes. Scheduled posting to Instagram, Facebook, TikTok, YouTube and Google Business Profile is included in all three plans, with your caption and hashtags. You can also download the finished video and post it yourself.</p></details>
   <details><summary>Who owns the videos?</summary><p>You do. Your footage stays yours and the finished edits are yours to keep.</p></details>
   <details><summary>Can I cancel?</summary><p>Yes. Plans are monthly with no lock-in. Cancel before your next billing date and you won't be charged again.</p></details>
 </div></section>
@@ -386,8 +381,10 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:14px;display:flex;justif
 <section id="contact"><div class="wrap">
   <div class="final rv">
     <h2>Your first Reel is on us.</h2>
-    <p>Send one raw clip and tell us the style you like. You get a finished Reel back before you pay anything.</p>
-    <a class="btn" href="mailto:rohan@myva.in?subject=Free%20sample%20Reel">Request my free Reel →</a>
+    <p>Send one raw clip and tell us the style you like. You get a finished Reel back before you pay anything. No card needed.</p>
+    <a class="btn" href="mailto:rohan@myva.in?subject=Free%20sample%20Reel&body=Hi%2C%0A%0AI%20would%20like%20a%20free%20sample%20Reel.%0A%0AMy%20name%3A%0AMy%20Instagram%20or%20YouTube%20link%3A%0ACaption%20language%20(English%20or%20Spanish)%3A%0ALink%20to%20one%20raw%20clip%20(Google%20Drive)%3A%0AStyle%20I%20like%20(a%20link%20is%20fine)%3A%0A">Request my free Reel →</a>
+    <p class="alt">Or write to <b>rohan@myva.in</b></p>
+    <ol class="next"><li>Email us one raw clip (a Google Drive link is fine).</li><li>We edit it and a person checks it.</li><li>You see the result first. Then you decide.</li></ol>
   </div>
 </div></section>
 </main>
@@ -396,25 +393,6 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:14px;display:flex;justif
 
 <script>
 (function(){
-  // phone captions
-  var words="SEND RAW FOOTAGE GET FINISHED REELS".split(" "),cap=document.getElementById("cap"),i=0;
-  words.forEach(function(w){var s=document.createElement("span");s.textContent=w;cap.appendChild(s)});
-  var spans=cap.children;
-  function tick(){for(var k=0;k<spans.length;k++)spans[k].className=k===i?"on":"";i=(i+1)%spans.length}
-  tick();setInterval(tick,700);
-  var eq=document.getElementById("eq");
-  for(var k=0;k<22;k++){var b=document.createElement("i");b.style.animationDelay=(-Math.random()).toFixed(2)+"s";b.style.animationDuration=(0.6+Math.random()*0.8).toFixed(2)+"s";eq.appendChild(b)}
-
-  // timeline
-  function add(el,cls,w,extra){var d=document.createElement("div");d.className="blk "+(cls||"");d.style.flexBasis=w+"%";if(extra)d.style.setProperty("--w",w+"%");el.appendChild(d)}
-  var raw=document.getElementById("raw"),edit=document.getElementById("edit"),caps=document.getElementById("caps"),mus=document.getElementById("mus");
-  [["",16],["gap",5],["",22],["gap",7],["",14],["gap",4],["",20],["gap",6]].forEach(function(p){add(raw,p[0],p[1],p[0]==="gap")});
-  [16,22,14,20].forEach(function(w){add(edit,"",w*1.18)});
-  for(var c=0;c<9;c++)add(caps,"",8.5);
-  for(var m=0;m<70;m++){var bar=document.createElement("i");bar.style.height=(20+Math.abs(Math.sin(m*0.7))*60+Math.random()*20)+"%";mus.appendChild(bar)}
-  var tc=document.getElementById("timecode"),t0=Date.now();
-  setInterval(function(){var s=((Date.now()-t0)/1000)%6;tc.textContent="00:0"+Math.floor(s)+"."+Math.floor((s%1)*10)},100);
-
   // calculator
   var s1=document.getElementById("s1"),s2=document.getElementById("s2"),o1=document.getElementById("o1"),o2=document.getElementById("o2");
   var plans=[{n:"Starter",p:299,r:12,l:0},{n:"Growth",p:699,r:20,l:4},{n:"Pro",p:1299,r:30,l:8}];
@@ -429,7 +407,7 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:14px;display:flex;justif
     pp.textContent=best.n;pr.textContent=fmt(best.p)+" / month";
     if(payg>best.p){sv.textContent="Saves you "+fmt(payg-best.p)+" vs pay-as-you-go ("+fmt(payg)+")"}
     else{sv.textContent="";}
-    nt.textContent=payg<=best.p?"At this volume pay-as-you-go ("+fmt(payg)+") costs less. Plans pay off when you use most of the quota.":"Includes "+best.r+" Reels/Shorts"+(best.l?" and "+best.l+" long videos":"")+" per month.";
+    nt.textContent=payg<=best.p?"At this volume pay-as-you-go ("+fmt(payg)+") costs less. Plans pay off when you use most of the quota.":"Includes "+best.r+" Reels or Shorts"+(best.l?" and "+best.l+" long videos":"")+" per month.";
   }
   s1.addEventListener("input",calc);s2.addEventListener("input",calc);calc();
 
@@ -442,5 +420,6 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:14px;display:flex;justif
 })();
 </script>
 <script>document.addEventListener("play",function(e){document.querySelectorAll(".sm video").forEach(function(v){if(v!==e.target)v.pause()})},true)</script>
+<div class="sticky-cta"><a class="btn" href="#contact">Get your first Reel free →</a></div>
 </body>
 </html>
