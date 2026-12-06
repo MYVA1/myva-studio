@@ -7,143 +7,136 @@
 <meta name="description" content="MyVA Studio designs and builds websites, online stores and business systems for small businesses anywhere in the world. See the work and book a free call.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
-<!-- Theme: Hallmark "Coral" (MIT). Previous design followed the unslop skill by Damir Sokolovsky (@heydamir), CC BY 4.0 -->
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
 <style>
-:root{
-  --bg:oklch(97% .006 55); --raised:oklch(94.5% .007 55); --card:oklch(98.8% .0045 80);
-  --text:oklch(21% .012 38); --text-2:oklch(36% .013 42); --text-3:oklch(47% .013 45);
-  --hair:oklch(32% .03 50/.16);
-  --dark:oklch(22% .011 40); --on-dark:oklch(96.5% .006 70); --on-dark-2:oklch(80% .008 60); --hair-dark:rgba(255,255,255,.16);
-  --accent:oklch(74% .125 30); --accent-2:oklch(54% .165 29); --focus:oklch(54% .17 30);
-  --shade:32% .03 50; --lit:100% .005 80; --deep:7% .01 40;
-  --edge:inset 0 1px 0 oklch(var(--lit)/.9),inset 0 -1px 0 oklch(var(--shade)/.07),0 0 0 .5px oklch(var(--shade)/.22),0 1px 0 oklch(var(--shade)/.12);
-  --cast:6px 5px 10px -6px oklch(var(--shade)/.3); --cast-lift:12px 10px 18px -8px oklch(var(--shade)/.3);
-  --groove:inset 1px 1.5px 2px oklch(var(--shade)/.16),inset -1px -1px 0 oklch(var(--lit)/.9),0 0 0 .5px oklch(var(--shade)/.2);
-  --tex-cotton:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360'%3E%3Cfilter id='a'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.011' numOctaves='3' seed='3'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .45 0 0 0 0 .35 0 0 0 .07 0'/%3E%3C/filter%3E%3Cfilter id='b'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.92' numOctaves='2' seed='8'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .4 0 0 0 0 .3 0 0 0 .06 0'/%3E%3C/filter%3E%3Crect width='360' height='360' filter='url(%23a)'/%3E%3Crect width='360' height='360' filter='url(%23b)'/%3E%3C/svg%3E");
-  --tex-desk:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360'%3E%3Cfilter id='a'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.018' numOctaves='3' seed='5'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .4 0 0 0 0 .3 0 0 0 .035 0'/%3E%3C/filter%3E%3Cfilter id='b'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='2'/%3E%3CfeColorMatrix values='0 0 0 0 .4 0 0 0 0 .3 0 0 0 0 .2 0 0 0 .04 0'/%3E%3C/filter%3E%3Crect width='360' height='360' filter='url(%23a)'/%3E%3Crect width='360' height='360' filter='url(%23b)'/%3E%3C/svg%3E");
-  --ease:cubic-bezier(.22,1,.36,1);
-  --sans:'General Sans','Instrument Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
-  --mono:'Geist Mono',ui-monospace,monospace;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:auto}
-body{margin:0;background:var(--bg);color:var(--text);font:400 17px/26px var(--sans);-webkit-font-smoothing:antialiased}
-h1,h2,h3,p,ul,ol,figure{margin:0;padding:0}
-ul,ol{list-style:none}
-a{color:inherit;text-decoration-color:transparent}
-h1,h2,h3{font-family:var(--sans);font-weight:600;letter-spacing:-.03em}
-h1{font-size:clamp(42px,5.8vw,76px);line-height:1.03}
-h2{font-size:clamp(32px,3.6vw,48px);line-height:1.08}
-h3{font-size:19px;line-height:25px;letter-spacing:-.02em}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-section{padding:96px 0}
-.head{text-align:center;margin:0 auto 48px;max-width:40rem}
-.head p{color:var(--text-2);margin-top:12px;font-size:18px;line-height:28px}
-.skip{position:absolute;left:-999px;top:8px;background:var(--card);padding:8px 16px;border-radius:8px;z-index:100}
-.skip:focus{left:8px}
-:focus-visible{outline:2px solid var(--focus);outline-offset:3px;border-radius:8px}
-
-/* letterpress controls */
-.btn{display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 26px;border-radius:8px;font:500 16px/24px var(--sans);text-decoration:none;border:0;transition:transform .18s var(--ease),box-shadow .18s var(--ease)}
-.btn:hover{transform:translateY(-1px)}
-.btn:active{transform:translateY(1px)}
-.btn-primary{background:var(--dark);color:var(--on-dark);text-shadow:0 -.75px 0 var(--text);box-shadow:var(--cast)}
-.btn-primary:hover{box-shadow:var(--cast-lift)}
-.btn-secondary,.btn-light{background-color:var(--card);background-image:var(--tex-cotton);color:var(--text);text-shadow:.5px .75px 0 var(--card);box-shadow:var(--edge),var(--cast)}
-.btn-secondary:hover,.btn-light:hover{box-shadow:var(--edge),var(--cast-lift)}
-.btn-sm{height:38px;padding:0 18px;font-size:15px}
-
-header{position:sticky;top:0;z-index:20;background:oklch(97% .006 55/.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--hair)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+:root{--bg:#faf9f6;--card:#fff;--ink:#101828;--ink-2:#475467;--ink-3:#667085;--hair:rgba(16,24,40,.1);
+--blue:#0649a8;--blue-h:#053d8a;--blue-soft:#e8f0fd;--night:#0d1526;--on-night:#e9eefb;--on-night-2:#a9b6d3;--lite:#8db4ff;
+--display:'Bricolage Grotesque','Instrument Sans',system-ui,sans-serif;--sans:'Instrument Sans',system-ui,-apple-system,'Segoe UI',sans-serif;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,ol,figure{margin:0;padding:0}ul,ol{list-style:none}a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-.03em;line-height:1.04}
+h1{font-size:clamp(40px,5.2vw,70px);text-wrap:balance}h2{font-size:clamp(32px,4vw,52px)}h3{font-size:21px;letter-spacing:-.02em;line-height:1.2}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}section{padding:96px 0}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;padding:8px 16px;border-radius:8px;z-index:100}.skip:focus{left:8px}
+:focus-visible{outline:3px solid #7aa7ff;outline-offset:2px;border-radius:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 28px;border-radius:12px;font:600 17px var(--sans);text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:transform .15s var(--ease),background-color .15s,box-shadow .15s}
+.btn:active{transform:scale(.98)}
+.btn-primary{background:var(--blue);color:#fff;box-shadow:0 6px 18px -6px rgba(6,73,168,.6)}.btn-primary:hover{background:var(--blue-h);transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--hair)}.btn-ghost:hover{background:#fff;border-color:rgba(16,24,40,.25)}
+.btn-lite{background:#fff;color:var(--night)}.btn-lite:hover{background:var(--blue-soft)}
+.btn-sm{min-height:40px;padding:0 18px;font-size:15px;border-radius:10px;box-shadow:none}
+header{position:sticky;top:0;z-index:30;background:rgba(250,249,246,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--hair)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
 .logo{display:block;position:relative;width:80px;height:44px;overflow:hidden;flex:none}
 .logo img{position:absolute;left:-7px;top:-25px;width:94px;height:94px;max-width:none;mix-blend-mode:multiply}
-.brand .name{font:500 21px/1 var(--sans);letter-spacing:-.03em;color:var(--text-2)}
+.brand .name{font:600 20px/1 var(--display);color:var(--ink-2);letter-spacing:-.02em}
 .nav-links{display:flex;align-items:center;gap:30px}
-.nav-links a:not(.btn){text-decoration:none;font-size:15px;font-weight:500;color:var(--text-2)}
-.nav-links a:not(.btn):hover{color:var(--text);text-decoration:underline;text-decoration-color:var(--accent-2);text-underline-offset:5px}
+.nav-links a:not(.btn){text-decoration:none;font-size:15px;font-weight:500;color:var(--ink-2)}.nav-links a:not(.btn):hover{color:var(--ink)}
 .menu{display:none;position:relative}
-.menu summary{list-style:none;cursor:pointer;height:38px;padding:0 14px;display:flex;align-items:center;border-radius:8px;font-size:15px;font-weight:500;background:var(--card);box-shadow:var(--edge),var(--cast)}
+.menu summary{list-style:none;cursor:pointer;height:40px;padding:0 14px;display:flex;align-items:center;border:1px solid var(--hair);border-radius:10px;font-weight:500;font-size:15px;background:#fff}
 .menu summary::-webkit-details-marker{display:none}
-.menu ul{position:absolute;right:0;top:46px;width:210px;background-color:var(--card);background-image:var(--tex-cotton);border-radius:8px;padding:8px;box-shadow:var(--edge),var(--cast-lift)}
-.menu li a{display:block;padding:9px 12px;border-radius:6px;text-decoration:none;font-size:15px}
-.menu li a:hover{background:var(--raised)}
-@media (max-width:760px){.nav-links{display:none}.menu{display:block}}
+.menu ul{position:absolute;right:0;top:48px;width:210px;background:#fff;border:1px solid var(--hair);border-radius:14px;padding:8px;box-shadow:0 12px 32px rgba(16,24,40,.12)}
+.menu li a{display:block;padding:10px 12px;border-radius:8px;text-decoration:none;font-size:15px}.menu li a:hover{background:var(--bg)}
+@media (max-width:820px){.nav-links{display:none}.menu{display:block}}
 
-/* hero on the desk */
-.hero{padding:88px 0 80px;text-align:center;background-color:var(--raised);background-image:radial-gradient(90% 120% at 0% 30%,var(--card),transparent 62%),var(--tex-desk)}
-.hero h1{max-width:13em;margin:0 auto}
-.hero .sub{font-size:20px;line-height:30px;color:var(--text-2);max-width:38rem;margin:24px auto 0}
-.actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:32px}
-.hero .line{font-size:14px;line-height:20px;color:var(--text-3);margin-top:20px;font-weight:500}
+/* hero */
+.hero{padding:64px 0 88px;background:radial-gradient(70% 60% at 85% 0%,var(--blue-soft),transparent 70%)}
+.hero-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center}
+.hero h1{max-width:12ch}
+.hero .sub{margin-top:22px;font-size:20px;line-height:30px;color:var(--ink-2);max-width:34rem}
+.ask{margin-top:34px}
+.ask p{font:600 15px var(--sans);color:var(--ink-2);margin-bottom:12px}
+.opts{display:flex;flex-wrap:wrap;gap:10px}
+.opt{font:600 16px var(--sans);padding:13px 20px;border-radius:999px;border:1.5px solid var(--hair);background:#fff;color:var(--ink);cursor:pointer;transition:all .18s var(--ease)}
+.opt:hover{border-color:var(--blue)}
+.opt[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.go{margin-top:22px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.go .alt{font-size:15px;color:var(--ink-2)}.go .alt a{font-weight:600;color:var(--blue)}
+.show{position:relative}
+.frame{background:#fff;border-radius:16px;box-shadow:0 30px 60px -24px rgba(16,24,40,.35),0 0 0 1px var(--hair);overflow:hidden}
+.frame .bar{display:flex;gap:6px;align-items:center;padding:12px 14px;background:#f2f4f7;border-bottom:1px solid var(--hair)}
+.frame .bar i{width:10px;height:10px;border-radius:50%;background:#d0d5dd}
+.frame .bar span{margin-left:10px;font-size:12px;color:var(--ink-3);background:#fff;border-radius:6px;padding:3px 12px;flex:1;max-width:260px}
+.frame .pic{aspect-ratio:16/10;background:#e4e7ec}
+.frame img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center;transition:opacity .25s}
+.frame img.sw{opacity:0}
+.cap{margin-top:18px;max-width:34rem}
+.cap b{display:block;font:700 22px/1.2 var(--display);letter-spacing:-.02em;color:var(--ink)}
+.cap span{display:block;margin-top:6px;color:var(--ink-2);font-size:16px}
+.cap a{display:inline-block;margin-top:8px;font-weight:600;color:var(--blue);font-size:15px}
+.cap small{display:inline-block;margin-bottom:8px;font-size:13px;font-weight:600;color:var(--blue);background:var(--blue-soft);padding:3px 10px;border-radius:999px}
+@media (max-width:900px){.hero{padding:40px 0 56px}.hero-grid{grid-template-columns:1fr;gap:36px}}
 
-.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px}
-.shots .shot{aspect-ratio:4/3}
-.shot{display:block;overflow:hidden;border-radius:8px;background-color:var(--card);padding:8px;box-shadow:var(--edge),var(--cast)}
-.shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center;border-radius:4px}
-.shots .shot:nth-child(1){transform:rotate(-1.2deg)}.shots .shot:nth-child(2){transform:translateY(8px) rotate(.8deg)}.shots .shot:nth-child(3){transform:rotate(-.6deg)}
-@media (max-width:760px){.shots{grid-template-columns:1fr 1fr}.shots .shot:last-child{display:none}}
+/* promise strip */
+.promise{padding:0}
+.promise ul{display:grid;grid-template-columns:repeat(4,1fr);background:var(--ink);color:#fff;border-radius:20px;overflow:hidden}
+.promise li{padding:26px 26px 28px;border-left:1px solid rgba(255,255,255,.12)}.promise li:first-child{border-left:0}
+.promise b{display:block;font:700 19px/1.25 var(--display);letter-spacing:-.02em}
+.promise span{display:block;margin-top:6px;font-size:15px;color:#b6c0d6}
+@media (max-width:900px){.promise ul{grid-template-columns:1fr 1fr}.promise li:nth-child(3){border-left:0}.promise li:nth-child(n+3){border-top:1px solid rgba(255,255,255,.12)}}
+@media (max-width:520px){.promise ul{grid-template-columns:1fr}.promise li{border-left:0;border-top:1px solid rgba(255,255,255,.12)}.promise li:first-child{border-top:0}}
 
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.tile{background-color:var(--card);background-image:linear-gradient(100deg,var(--card),transparent 45%),var(--tex-cotton);border-radius:8px;padding:28px 26px;box-shadow:var(--edge),var(--cast)}
-.tile .n{font:400 13px/24px var(--mono);color:var(--text-3)}
-.tile h3{margin-top:14px;font-size:24px;line-height:28px}
-.tile p{color:var(--text-2);margin-top:8px;font-size:15.5px;line-height:23px}
-.tile ul{margin-top:18px;border-radius:12px;box-shadow:var(--groove);background:oklch(var(--shade)/.03)}
-.tile li{position:relative;padding:10px 16px;font-size:15px;line-height:22px;font-weight:500}
-.tile li+li{border-top:1px solid oklch(var(--shade)/.12)}
-@media (max-width:900px){.grid{grid-template-columns:1fr}}
-
-.work{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.proj{position:relative;background-color:var(--card);background-image:linear-gradient(100deg,var(--card),transparent 45%),var(--tex-cotton);border-radius:8px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--edge),var(--cast);transition:transform .18s var(--ease),box-shadow .18s var(--ease)}
-.proj:hover{transform:translateY(-2px);box-shadow:var(--edge),var(--cast-lift)}
-.proj::before{content:"";position:absolute;top:0;left:22px;width:54px;height:7px;background:var(--accent);border-radius:0 0 4px 4px;z-index:2}
-.proj .shot{border-radius:5px;margin:14px 14px 0;aspect-ratio:16/10;padding:0;box-shadow:var(--groove);background:var(--raised)}
-.proj .shot img{border-radius:5px}
-.proj .body{padding:18px 22px 24px}
-.proj .kind{font-size:14px;line-height:20px;color:var(--text-3)}
-.proj .kind b{font-weight:600;color:var(--text)}
-.proj h3{font-size:22px;line-height:27px;margin-top:6px}
-.proj p{color:var(--text-2);font-size:15px;line-height:22px;margin-top:8px}
-.proj a.visit{display:inline-block;margin-top:12px;font-size:15px;font-weight:600;color:var(--text);text-decoration:underline;text-decoration-color:var(--accent-2);text-decoration-thickness:2px;text-underline-offset:4px}
-@media (max-width:900px){.work{grid-template-columns:1fr 1fr}}
+.head{max-width:44rem;margin-bottom:48px}.head p{margin-top:14px;font-size:19px;color:var(--ink-2)}
+.work{display:grid;grid-template-columns:repeat(6,1fr);gap:22px}
+.proj{grid-column:span 2;background:var(--card);border-radius:18px;overflow:hidden;box-shadow:0 0 0 1px var(--hair);display:flex;flex-direction:column;transition:transform .25s var(--ease),box-shadow .25s}
+.proj:hover{transform:translateY(-4px);box-shadow:0 0 0 1px var(--hair),0 24px 40px -22px rgba(16,24,40,.35)}
+.proj:nth-child(1),.proj:nth-child(2){grid-column:span 3}
+.proj .shot{display:block;aspect-ratio:16/10;overflow:hidden;background:#e4e7ec}
+.proj .shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .5s var(--ease)}
+.proj:hover .shot img{transform:scale(1.03)}
+.proj .body{padding:22px 24px 26px;display:flex;flex-direction:column;flex:1}
+.proj .kind{font-size:14px;font-weight:600;color:var(--blue)}
+.proj h3{margin-top:6px;font-size:24px}
+.proj p{margin-top:8px;color:var(--ink-2);font-size:15.5px;line-height:23px}
+.proj .visit{margin-top:auto;padding-top:14px;font-weight:600;color:var(--blue);font-size:15px}
+.proj .by{margin-top:auto;padding-top:14px;font-size:13px;color:var(--ink-3)}
+@media (max-width:900px){.work{grid-template-columns:1fr 1fr}.proj,.proj:nth-child(1),.proj:nth-child(2){grid-column:span 1}}
 @media (max-width:600px){.work{grid-template-columns:1fr}}
 
-/* the board (one ink band) */
-.how{background:var(--dark);color:var(--on-dark)}
-.how .head p{color:var(--on-dark-2)}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.steps li{background-color:var(--card);background-image:var(--tex-cotton);color:var(--text);border-radius:8px;padding:24px;box-shadow:var(--edge),6px 6px 14px -6px oklch(var(--deep)/.7)}
-.steps li:nth-child(odd){transform:rotate(-.7deg)}.steps li:nth-child(even){transform:translateY(6px) rotate(.7deg)}
-.steps .n{display:block;font:400 13px/1 var(--mono);color:var(--text-3);width:auto;height:auto;background:none;border-radius:0}
-.steps .n::before{content:"Step "}
-.steps h3{margin-top:14px;color:var(--text);font-size:21px}
-.steps p{color:var(--text-2);margin-top:8px;font-size:15px;line-height:22px}
-@media (max-width:1000px){.steps{grid-template-columns:1fr 1fr}}
-@media (max-width:560px){.steps{grid-template-columns:1fr}}
+.what{background:#fff;border-block:1px solid var(--hair)}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.tile{background:var(--bg);border-radius:18px;padding:30px 28px;box-shadow:0 0 0 1px var(--hair)}
+.tile h3{font-size:26px}.tile>p{margin-top:10px;color:var(--ink-2);font-size:16px}
+.tile ul{margin-top:18px;border-top:1px solid var(--hair);padding-top:6px}
+.tile li{position:relative;padding:8px 0 8px 26px;font-size:15.5px;font-weight:500}
+.tile li::before{content:"";position:absolute;left:2px;top:14px;width:6px;height:11px;border:solid var(--blue);border-width:0 2px 2px 0;transform:rotate(45deg) scale(.8)}
+@media (max-width:900px){.three{grid-template-columns:1fr}}
+
+.how{background:var(--night);color:var(--on-night)}
+.how h2{color:#fff}.how .head p{color:var(--on-night-2)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
+.steps li{position:relative;border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:26px 24px 28px;background:rgba(255,255,255,.03)}
+.steps .n{display:flex;width:44px;height:44px;border-radius:12px;align-items:center;justify-content:center;background:var(--lite);color:var(--night);font:700 20px var(--display)}
+.steps h3{margin-top:20px;color:#fff}.steps p{margin-top:8px;color:var(--on-night-2);font-size:15.5px;line-height:23px}
+.steps li.you{border-color:var(--lite)}
+.steps .tag{position:absolute;top:22px;right:20px;font-size:12px;font-weight:600;color:var(--lite)}
+@media (max-width:1000px){.steps{grid-template-columns:1fr 1fr}}@media (max-width:560px){.steps{grid-template-columns:1fr}}
 
 .get{display:grid;grid-template-columns:5fr 7fr;gap:64px;align-items:start}
-.get p{color:var(--text-2);margin-top:16px;max-width:26rem}
-.card{background-color:var(--card);background-image:linear-gradient(100deg,var(--card),transparent 45%),var(--tex-cotton);border-radius:8px;padding:12px 26px;box-shadow:var(--edge),var(--cast)}
-.card li{display:grid;grid-template-columns:18px 1fr;gap:12px;padding:12px 0;font-size:16px;line-height:24px;font-weight:500;color:var(--text);border-top:1px solid oklch(var(--shade)/.13)}
+.get>div>p{margin-top:16px;font-size:19px;color:var(--ink-2);max-width:26rem}
+.card{background:#fff;border-radius:18px;padding:14px 28px;box-shadow:0 0 0 1px var(--hair)}
+.card li{display:grid;grid-template-columns:28px 1fr;gap:12px;padding:15px 0;border-top:1px solid var(--hair);font-weight:500}
 .card li:first-child{border-top:0}
-.card li::before{content:"";width:5px;height:10px;margin:5px 0 0 5px;border:solid var(--accent-2);border-width:0 2px 2px 0;transform:rotate(45deg)}
-@media (max-width:900px){.get{grid-template-columns:1fr;gap:32px}}
+.card li::before{content:"";width:22px;height:22px;border-radius:50%;background:var(--blue-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath d='M6 11.5l3.2 3.2L16 8' fill='none' stroke='%230649a8' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/22px no-repeat}
+@media (max-width:900px){.get{grid-template-columns:1fr;gap:28px}}
 
 .cta{padding-top:0}
-.panel{background:var(--dark);color:var(--on-dark);border-radius:8px;padding:64px 32px;text-align:center;box-shadow:var(--cast)}
-.panel h2{color:var(--on-dark)}
-.panel p{color:var(--on-dark-2);margin:16px auto 0;max-width:32rem;font-size:18px;line-height:28px}
-.panel .meta{font-size:15px;line-height:22px;margin-top:24px}
-.panel .meta a{color:var(--on-dark)}
-footer{border-top:1px solid var(--hair);padding:24px 0;font-size:14px;line-height:20px;color:var(--text-3)}
-.foot{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
-.foot a{color:var(--text-2)}
-.foot a:hover{text-decoration-color:var(--accent-2);text-underline-offset:3px}
-@media (max-width:760px){section{padding:64px 0}.hero{padding:56px 0 48px}.head{margin-bottom:32px}.panel{padding:48px 24px}.steps li,.shots .shot{transform:none!important}}
-@media (prefers-reduced-motion:reduce){.btn,.proj{transition:none}}
+.panel{background:var(--blue);color:#fff;border-radius:28px;padding:72px 40px;text-align:center;position:relative;overflow:hidden}
+.panel::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 80% at 80% 0%,rgba(255,255,255,.18),transparent 60%),radial-gradient(50% 60% at 0% 100%,rgba(0,0,0,.25),transparent 60%)}
+.panel>*{position:relative}
+.panel h2{color:#fff;max-width:16ch;margin:0 auto}
+.panel p{margin:18px auto 0;max-width:34rem;font-size:19px;color:#dbe6fb}
+.panel .go{justify-content:center;margin-top:30px}
+.panel .meta{margin-top:22px;font-size:15px;color:#dbe6fb}.panel .meta a{color:#fff;font-weight:600}
+footer{border-top:1px solid var(--hair);padding:24px 0 96px;font-size:14px;color:var(--ink-3)}
+.foot{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}.foot a{color:var(--ink-2)}
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:none}
+.sticky .btn{width:100%;box-shadow:0 12px 30px -8px rgba(6,73,168,.7)}
+@media (max-width:820px){.sticky{display:block}section{padding:64px 0}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-3ESG9XKSZ1"></script>
@@ -152,128 +145,111 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
-<header>
-  <div class="wrap nav">
-    <a class="brand" href="#top" aria-label="MyVA Studio home"><span class="logo"><img src="https://myva.in/wp-content/uploads/2023/11/cropped-New-Marketing-Kit-4.png" alt="MyVA" width="94" height="94"></span><span class="name">Studio</span></a>
-    <nav class="nav-links" aria-label="Main">
-      <a href="#work">Work</a>
-      <a href="#services">Services</a>
-      <a href="/video-editing">Video editing</a>
-      <a href="#how">How it works</a>
-      <a class="btn btn-primary btn-sm" href="#contact">Book a call</a>
-    </nav>
-    <details class="menu">
-      <summary>Menu</summary>
-      <ul>
-        <li><a href="#work">Work</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="/video-editing">Video editing</a></li>
-        <li><a href="#how">How it works</a></li>
-        <li><a href="#contact">Book a call</a></li>
-      </ul>
-    </details>
-  </div>
-</header>
-
+<header><div class="wrap nav">
+  <a class="brand" href="#top" aria-label="MyVA Studio home"><span class="logo"><img src="https://myva.in/wp-content/uploads/2023/11/cropped-New-Marketing-Kit-4.png" alt="MyVA" width="94" height="94"></span><span class="name">Studio</span></a>
+  <nav class="nav-links" aria-label="Main"><a href="#work">Work</a><a href="#services">Services</a><a href="/video-editing">Video editing</a><a href="#how">How it works</a><a class="btn btn-primary btn-sm" href="#contact">Book a call</a></nav>
+  <details class="menu"><summary>Menu</summary><ul><li><a href="#work">Work</a></li><li><a href="#services">Services</a></li><li><a href="/video-editing">Video editing</a></li><li><a href="#how">How it works</a></li><li><a href="#contact">Book a call</a></li></ul></details>
+</div></header>
 <main id="main">
-
-<section class="hero" id="top">
-  <div class="wrap">
-    <h1>Websites and stores that work as hard as you do</h1>
-    <p class="sub">MyVA Studio designs and builds websites, online stores and business systems for small businesses, remotely and for clients anywhere</p>
-    <div class="actions">
-      <a class="btn btn-primary" href="#contact">Book a free call</a>
-      <a class="btn btn-secondary" href="#work">See the work</a>
-    </div>
-    <p class="line">Every project below was delivered for a real client</p>
-    <div class="shots">
-      <a class="shot" href="#work"><img src="https://myva.in/wp-content/uploads/2026/08/flex-nutrition-homepage.jpg" alt="Flex Nutrition online store homepage built by MyVA" width="800" height="600"></a>
-      <a class="shot" href="#work"><img src="https://myva.in/wp-content/uploads/2026/10/Fiji-Wildflower-Micro-Bakery-homepage-built-by-MyVA.png" alt="Fiji Wildflower Micro Bakery website built by MyVA" width="800" height="600" loading="lazy"></a>
-      <a class="shot" href="#work"><img src="https://myva.in/wp-content/uploads/2026/08/solid-ground-homepage.jpg" alt="Solid Ground Movement website designed by MyVA" width="800" height="600" loading="lazy"></a>
-    </div>
-  </div>
-</section>
-
-<section id="work" style="padding-top:32px">
-  <div class="wrap">
-    <div class="head">
-      <h2>Selected work</h2>
-      <p>Websites, stores and systems we have built and run</p>
-    </div>
-    <div class="work">
-      <article class="proj"><a class="shot" href="https://flexnutritionthecage.com/" rel="noopener"><img src="https://myva.in/wp-content/uploads/2026/08/flex-nutrition-collection.jpg" alt="Flex Nutrition supplement collection page" width="800" height="500" loading="lazy"></a><div class="body"><p class="kind"><b>Online store</b> · Flex Nutrition</p><h3>A supplement catalogue built to sell in 28 markets</h3><p>A full Shopify store with a four-level catalogue, brand collections and multi-currency checkout from launch.</p><a class="visit" href="https://flexnutritionthecage.com/" rel="noopener">Visit the store</a></div></article>
-      <article class="proj"><a class="shot" href="https://fijiwildflowersbakery.com/" rel="noopener"><img src="https://myva.in/wp-content/uploads/2026/10/fiji-wildflower-order.png" alt="Fiji Wildflower Micro Bakery order form" width="800" height="500" loading="lazy"></a><div class="body"><p class="kind"><b>Website and order form</b> · Fiji Wildflower Micro Bakery</p><h3>A bakery's menu, reviews and orders on one page</h3><p>An image-led single page with an order form that shows a running total, feeding the owner's Google Sheet.</p><a class="visit" href="https://fijiwildflowersbakery.com/" rel="noopener">Visit the site</a></div></article>
-      <article class="proj"><a class="shot" href="https://myva.in/our-work/" rel="noopener"><img src="https://myva.in/wp-content/uploads/2026/08/itsmeglady-homepage.jpg" alt="It's Me Glady Shopify store homepage" width="800" height="500" loading="lazy"></a><div class="body"><p class="kind"><b>Online store</b> · It's Me Glady</p><h3>A store built from nothing but a brand</h3><p>A Shopify build from scratch, with collections that organize themselves as the catalogue grows.</p></div></article>
-      <article class="proj"><a class="shot" href="https://myva.in/our-work/" rel="noopener"><img src="https://myva.in/wp-content/uploads/2026/08/solid-ground-service.jpg" alt="Solid Ground Movement service page" width="800" height="500" loading="lazy"></a><div class="body"><p class="kind"><b>Website and SEO</b> · Solid Ground Movement</p><h3>A full studio site, built to be found</h3><p>A multi-page site with booking, on-page SEO and a Google Business Profile for local search.</p></div></article>
-      <article class="proj"><a class="shot" href="https://myva.in/our-work/" rel="noopener"><img src="https://myva.in/wp-content/uploads/2026/08/ricardo-dashboard.jpg" alt="Real estate command center dashboard in Google Sheets" width="800" height="500" loading="lazy"></a><div class="body"><p class="kind"><b>Business system</b> · Real estate brokerage</p><h3>A command center for a one-person brokerage</h3><p>A Google Sheets system for commissions, expenses and profit, synced to the CRM with Apps Script.</p></div></article>
-      <article class="proj"><a class="shot" href="https://bkmuu.in/" rel="noopener"><img src="https://myva.in/wp-content/uploads/2026/09/bkmuu-homepage.jpg" alt="BKMUU union website homepage" width="800" height="500" loading="lazy"></a><div class="body"><p class="kind"><b>Website and IT support</b> · BKMUU</p><h3>A national organization, online and reachable</h3><p>A website plus the domain, hosting and organizational email behind it, with ongoing technical support.</p><a class="visit" href="https://bkmuu.in/" rel="noopener">Visit the site</a></div></article>
+<section class="hero" id="top"><div class="wrap hero-grid">
+  <div>
+    <h1>A website you will be proud to send customers to</h1>
+    <p class="sub">MyVA Studio designs and builds websites, online stores and business systems for small businesses, remotely and for clients anywhere.</p>
+    <div class="ask" role="group" aria-label="What do you need?">
+      <p>What do you need built?</p>
+      <div class="opts">
+        <button class="opt" type="button" data-k="site" aria-pressed="true">A website</button>
+        <button class="opt" type="button" data-k="store" aria-pressed="false">An online store</button>
+        <button class="opt" type="button" data-k="system" aria-pressed="false">A business system</button>
+      </div>
+      <div class="go">
+        <a class="btn btn-primary" id="cta" href="https://myva.in/contact-us/" data-plan="hero-book">Book a free call</a>
+        <span class="alt">or <a id="mail" href="mailto:rohan@myva.in?subject=I%20need%20a%20website">email what you need</a></span>
+      </div>
     </div>
   </div>
-</section>
-
-<section class="how" id="services" style="background:var(--card);color:var(--text);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)">
-  <div class="wrap">
-    <div class="head">
-      <h2>What we build</h2>
-      <p>Three things, done properly</p>
-    </div>
-    <ul class="grid">
-      <li class="tile"><span class="n" aria-hidden="true">1</span><h3>Websites</h3><p>Clear, fast, mobile-ready sites in your brand, built on WordPress, Wix, Squarespace or your preferred platform.</p><ul><li>Custom design and build</li><li>SEO set up on every page</li><li>Booking and contact forms</li></ul></li>
-      <li class="tile"><span class="n" aria-hidden="true">2</span><h3>Online stores</h3><p>Shopify stores built to turn browsers into buyers, from catalogue structure to checkout.</p><ul><li>Product and collection setup</li><li>Payments, shipping and currencies</li><li>Subscriptions and bundles</li></ul></li>
-      <li class="tile"><span class="n" aria-hidden="true">3</span><h3>Business systems</h3><p>Spreadsheets, dashboards and automations that replace scattered tools and manual re-entry.</p><ul><li>Google Sheets dashboards</li><li>CRM sync and automation</li><li>Intake forms and workflows</li></ul></li>
-    </ul>
+  <div class="show" aria-live="polite">
+    <div class="frame"><div class="bar"><i></i><i></i><i></i><span id="url">Built for a real client</span></div>
+      <div class="pic"><img id="pic" src="https://myva.in/wp-content/uploads/2026/08/solid-ground-homepage.jpg" alt="Solid Ground Movement website designed by MyVA" width="800" height="500"></div></div>
+    <div class="cap"><small id="tag">Website and SEO</small><b id="ttl">A full studio site, built to be found</b><span id="dsc">A multi-page site with booking, on-page SEO and a Google Business Profile for local search.</span><a id="lnk" href="#work" hidden></a></div>
   </div>
-</section>
+</div></section>
 
-<section class="how" id="how" style="background:var(--dark);color:var(--on-dark)">
-  <div class="wrap">
-    <div class="head">
-      <h2>From blank page to live</h2>
-      <p>You show up for approvals and feedback. We handle the rest.</p>
-    </div>
-    <ol class="steps">
-      <li><span class="n" aria-hidden="true">1</span><h3>Discovery call</h3><p>We learn about your business, your goals and what you want the site to do for you.</p></li>
-      <li><span class="n" aria-hidden="true">2</span><h3>Design mockup</h3><p>You approve a visual design before any code is written.</p></li>
-      <li><span class="n" aria-hidden="true">3</span><h3>Build and review</h3><p>We build the full site and share a preview link to review on any device.</p></li>
-      <li><span class="n" aria-hidden="true">4</span><h3>Launch</h3><p>We go live, test everything and hand over the keys, or keep managing it for you.</p></li>
-    </ol>
+<section class="promise"><div class="wrap"><ul>
+  <li><b>See it before we build it</b><span>You approve a visual design before any code is written.</span></li>
+  <li><b>It is yours completely</b><span>Full ownership, live on your own domain.</span></li>
+  <li><b>30 days of support</b><span>We stay with you after launch.</span></li>
+  <li><b>Start with a free call</b><span>15 minutes. No obligation, no sales pressure.</span></li>
+</ul></div></section>
+
+<section id="work"><div class="wrap">
+  <div class="head"><h2>Real businesses. Real results.</h2><p>Every project below was delivered for a real client: stores, sites and systems we have built and run.</p></div>
+  <div class="work">
+<article class="proj"><a class="shot" href="https://flexnutritionthecage.com/" rel="noopener"><img src="https://myva.in/wp-content/uploads/2026/08/flex-nutrition-collection.jpg" alt="Flex Nutrition supplement collection page" width="800" height="500" loading="lazy"></a><div class="body"><p class="kind">Online store</p><h3>A supplement catalogue built to sell in 28 markets · Flex Nutrition</h3><p>A full Shopify store with a four-level catalogue, brand collections and multi-currency checkout from launch.</p><a class="visit" href="https://flexnutritionthecage.com/" rel="noopener">Visit the store →</a></div></article>
+<article class="proj"><a class="shot" href="https://fijiwildflowersbakery.com/" rel="noopener"><img src="https://myva.in/wp-content/uploads/2026/10/fiji-wildflower-order.png" alt="Fiji Wildflower Micro Bakery order form" width="800" height="500" loading="lazy"></a><div class="body"><p class="kind">Website and order form</p><h3>A bakery's menu, reviews and orders on one page · Fiji Wildflower Micro Bakery</h3><p>An image-led single page with an order form that shows a running total, feeding the owner's Google Sheet.</p><a class="visit" href="https://fijiwildflowersbakery.com/" rel="noopener">Visit the site →</a></div></article>
+<article class="proj"><a class="shot" href="https://myva.in/our-work/" rel="noopener"><img src="https://myva.in/wp-content/uploads/2026/08/itsmeglady-homepage.jpg" alt="It's Me Glady Shopify store homepage" width="800" height="500" loading="lazy"></a><div class="body"><p class="kind">Online store</p><h3>A store built from nothing but a brand · It's Me Glady</h3><p>A Shopify build from scratch, with collections that organize themselves as the catalogue grows.</p><span class="by">Built and delivered by MyVA Studio</span></div></article>
+<article class="proj"><a class="shot" href="https://myva.in/our-work/" rel="noopener"><img src="https://myva.in/wp-content/uploads/2026/08/solid-ground-service.jpg" alt="Solid Ground Movement service page" width="800" height="500" loading="lazy"></a><div class="body"><p class="kind">Website and SEO</p><h3>A full studio site, built to be found · Solid Ground Movement</h3><p>A multi-page site with booking, on-page SEO and a Google Business Profile for local search.</p><span class="by">Built and delivered by MyVA Studio</span></div></article>
+<article class="proj"><a class="shot" href="https://myva.in/our-work/" rel="noopener"><img src="https://myva.in/wp-content/uploads/2026/08/ricardo-dashboard.jpg" alt="Real estate command center dashboard in Google Sheets" width="800" height="500" loading="lazy"></a><div class="body"><p class="kind">Business system</p><h3>A command center for a one-person brokerage · Real estate brokerage</h3><p>A Google Sheets system for commissions, expenses and profit, synced to the CRM with Apps Script.</p><span class="by">Built and delivered by MyVA Studio</span></div></article>
+<article class="proj"><a class="shot" href="https://bkmuu.in/" rel="noopener"><img src="https://myva.in/wp-content/uploads/2026/09/bkmuu-homepage.jpg" alt="BKMUU union website homepage" width="800" height="500" loading="lazy"></a><div class="body"><p class="kind">Website and IT support</p><h3>A national organization, online and reachable · BKMUU</h3><p>A website plus the domain, hosting and organizational email behind it, with ongoing technical support.</p><a class="visit" href="https://bkmuu.in/" rel="noopener">Visit the site →</a></div></article>
   </div>
-</section>
+</div></section>
 
-<section>
-  <div class="wrap get">
-    <div><h2>What you get at the end</h2><p>No tech jargon and no confusion. Exactly what we build for you.</p></div>
-    <article class="card"><ul>
-      <li>A fully working site live on your domain</li>
-      <li>A layout that works on every screen size</li>
-      <li>A contact form connected to your email</li>
-      <li>Google Analytics set up and tracking</li>
-      <li>Basic SEO configured on every page</li>
-      <li>30 days of support after launch</li>
-      <li>Full ownership: it is yours completely</li>
-    </ul></article>
-  </div>
-</section>
+<section id="services" class="what"><div class="wrap">
+  <div class="head"><h2>Three things, done properly</h2></div>
+  <ul class="three">
+    <li class="tile"><h3>Websites</h3><p>Clear, fast, mobile-ready sites in your brand, built on WordPress, Wix, Squarespace or your preferred platform.</p><ul><li>Custom design and build</li><li>SEO set up on every page</li><li>Booking and contact forms</li></ul></li>
+    <li class="tile"><h3>Online stores</h3><p>Shopify stores built to turn browsers into buyers, from catalogue structure to checkout.</p><ul><li>Product and collection setup</li><li>Payments, shipping and currencies</li><li>Subscriptions and bundles</li></ul></li>
+    <li class="tile"><h3>Business systems</h3><p>Spreadsheets, dashboards and automations that replace scattered tools and manual re-entry.</p><ul><li>Google Sheets dashboards</li><li>CRM sync and automation</li><li>Intake forms and workflows</li></ul></li>
+  </ul>
+</div></section>
 
-<section class="cta" id="contact">
-  <div class="wrap">
-    <div class="panel">
-      <h2>Tell us what you want to build</h2>
-      <p>Book a free 15-minute call. No obligation and no sales pressure.</p>
-      <div class="actions"><a class="btn btn-light" href="https://myva.in/contact-us/">Book a free call</a></div>
-      <p class="meta">Or email <a href="mailto:rohan@myva.in">rohan@myva.in</a></p>
-    </div>
-  </div>
-</section>
+<section class="how" id="how"><div class="wrap">
+  <div class="head"><h2>You show up for approvals and feedback. We handle the rest.</h2><p>From blank page to live.</p></div>
+  <ol class="steps">
+    <li><span class="n" aria-hidden="true">1</span><h3>Discovery call</h3><p>We learn about your business, your goals and what you want the site to do for you.</p></li>
+    <li class="you"><span class="tag">You approve</span><span class="n" aria-hidden="true">2</span><h3>Design mockup</h3><p>You approve a visual design before any code is written.</p></li>
+    <li class="you"><span class="tag">You review</span><span class="n" aria-hidden="true">3</span><h3>Build and review</h3><p>We build the full site and share a preview link to review on any device.</p></li>
+    <li><span class="n" aria-hidden="true">4</span><h3>Launch</h3><p>We go live, test everything and hand over the keys, or keep managing it for you.</p></li>
+  </ol>
+</div></section>
 
+<section><div class="wrap get">
+  <div><h2>What you get at the end</h2><p>No tech jargon and no confusion. Exactly what we build for you.</p></div>
+  <article class="card"><ul>
+    <li>A fully working site live on your domain</li><li>A layout that works on every screen size</li><li>A contact form connected to your email</li><li>Google Analytics set up and tracking</li><li>Basic SEO configured on every page</li><li>30 days of support after launch</li><li>Full ownership: it is yours completely</li>
+  </ul></article>
+</div></section>
+
+<section class="cta" id="contact"><div class="wrap"><div class="panel">
+  <h2>Tell us what you want to build</h2>
+  <p>Book a free 15-minute call. No obligation and no sales pressure.</p>
+  <div class="go"><a class="btn btn-lite" href="https://myva.in/contact-us/" data-plan="footer-book">Book a free call</a></div>
+  <p class="meta">Or email <a href="mailto:rohan@myva.in">rohan@myva.in</a></p>
+</div></div></section>
 </main>
-
-<footer>
-  <div class="wrap foot">
-    <span>© 2026 MyVA Studio, a MyVA Virtual Assistant company</span>
-    <span><a href="https://myva.in/">MyVA virtual assistants</a> · <a href="https://myva.in/privacy-policy/">Privacy Policy</a> · <a href="https://myva.in/terms-of-service/">Terms of Service</a></span>
-  </div>
-</footer>
+<footer><div class="wrap foot">
+  <span>© 2026 MyVA Studio, a MyVA Virtual Assistant company</span>
+  <span><a href="https://myva.in/">MyVA virtual assistants</a> · <a href="https://myva.in/privacy-policy/">Privacy Policy</a> · <a href="https://myva.in/terms-of-service/">Terms of Service</a></span>
+</div></footer>
+<div class="sticky"><a class="btn btn-primary" href="https://myva.in/contact-us/" data-plan="sticky-book">Book a free call</a></div>
+<script>
+(function(){
+var D={
+site:{img:"https://myva.in/wp-content/uploads/2026/08/solid-ground-homepage.jpg",alt:"Solid Ground Movement website designed by MyVA",tag:"Website and SEO",ttl:"A full studio site, built to be found",dsc:"A multi-page site with booking, on-page SEO and a Google Business Profile for local search.",mail:"I need a website"},
+store:{img:"https://myva.in/wp-content/uploads/2026/08/flex-nutrition-homepage.jpg",alt:"Flex Nutrition online store homepage built by MyVA",tag:"Online store",ttl:"A supplement catalogue built to sell in 28 markets",dsc:"A full Shopify store with a four-level catalogue, brand collections and multi-currency checkout from launch.",link:"https://flexnutritionthecage.com/",lt:"Visit the store →",mail:"I need an online store"},
+system:{img:"https://myva.in/wp-content/uploads/2026/08/ricardo-dashboard.jpg",alt:"Real estate command center dashboard in Google Sheets",tag:"Business system",ttl:"A command center for a one-person brokerage",dsc:"A Google Sheets system for commissions, expenses and profit, synced to the CRM with Apps Script.",mail:"I need a business system"}
+};
+var btns=document.querySelectorAll('.opt'),pic=document.getElementById('pic');
+function show(k){var d=D[k];
+btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.k===k?'true':'false')});
+pic.classList.add('sw');
+setTimeout(function(){pic.src=d.img;pic.alt=d.alt;pic.classList.remove('sw')},180);
+document.getElementById('tag').textContent=d.tag;document.getElementById('ttl').textContent=d.ttl;document.getElementById('dsc').textContent=d.dsc;
+var l=document.getElementById('lnk');if(d.link){l.href=d.link;l.textContent=d.lt;l.hidden=false}else{l.hidden=true}
+document.getElementById('mail').href='mailto:rohan@myva.in?subject='+encodeURIComponent(d.mail);
+if(window.gtag)gtag('event','chooser_select',{label:k});}
+btns.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.k)})});
+})();
+</script>
 </body>
 </html>
