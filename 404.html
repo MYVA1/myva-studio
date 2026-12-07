@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found | MyVA Studio</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script>
+// GitHub Pages answers "/video-editing/" (trailing slash) with this 404 page.
+// Send visitors to the same address without the slash when that page exists.
+(function(){
+  var p = location.pathname, known = { "/video-editing/": "/video-editing", "/index.html/": "/" };
+  var to = known[p];
+  if (to) location.replace(to + location.search + location.hash);
+})();
+</script>
+<style>
+:root{--bg:#f7f4ee;--text:#1f1b16;--text-2:#4a4238;--accent:#0649a8}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--text);font:400 17px/1.6 system-ui,-apple-system,'Segoe UI',sans-serif;padding:0 20px}
+main{max-width:520px;text-align:center}
+h1{font:400 clamp(36px,6vw,56px)/1.1 Georgia,serif;margin:0 0 14px}
+p{color:var(--text-2);margin:0 0 24px}
+nav{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+a{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;border:1px solid rgba(31,27,22,.18);color:var(--accent);font-weight:600;text-decoration:none}
+</style>
+</head>
+<body>
+<main>
+  <h1>Page not found</h1>
+  <p>This address does not exist on MyVA Studio. Try one of these pages.</p>
+  <nav aria-label="Main pages"><a href="/video-editing">Video editing</a><a href="/">Websites and online stores</a></nav>
+</main>
+</body>
+</html>
