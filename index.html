@@ -280,6 +280,12 @@ footer{border-top:1px solid var(--line);padding:var(--s8) 0 var(--s6)}
 .pk__price{margin:var(--s2) 0;font:400 40px/1 var(--font-display)}
 .pk__price span{font:400 15px/1 var(--font-text);color:var(--muted)}
 .pk__for{font-size:15px;color:var(--muted)}
+.me{display:grid;grid-template-columns:280px minmax(0,1fr);gap:var(--s7,48px);align-items:center;max-width:920px}
+.me__photo{width:280px;height:280px;border-radius:50%;background:#fff;object-fit:cover}
+.me h2{margin:0 0 var(--s4)}
+.me p{margin:0 0 var(--s4);max-width:560px}
+.me__links{display:flex;flex-wrap:wrap;gap:var(--s5);align-items:center;margin-bottom:0}
+@media(max-width:700px){.me{grid-template-columns:1fr;gap:var(--s5);justify-items:center;text-align:center}.me__photo{width:220px;height:220px}.me__links{justify-content:center}}
 .price__gift{border:1.5px dashed var(--brand);border-radius:var(--r-lg);padding:var(--s4) var(--s5);margin:0 0 var(--s6);font-size:17px}
 .price__note{margin:var(--s6) 0 var(--s5);color:var(--muted);font-size:15px;max-width:760px}
 @media(max-width:900px){.price{grid-template-columns:1fr}}
@@ -464,6 +470,19 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
         <li><b>Part of MyVA</b><span>MyVA Studio belongs to MyVA, a virtual assistant company that builds sites and stores for small businesses.</span></li>
       </ul>
     </div></div>
+  </section>
+
+  <section id="me" aria-labelledby="h-me">
+    <div class="wrap">
+      <div class="me">
+        <img class="me__photo" src="rohan-dhiman.webp" width="560" height="560" loading="lazy" alt="Rohan (Deepanshu Dhiman) of MyVA Studio">
+        <div>
+          <h2 id="h-me">Who you will work with</h2>
+          <p><b>I am Rohan (Deepanshu Dhiman).</b> You talk to me directly. I build the websites and online stores that the client reviews on this page are about. We meet first, then I show you a demo.</p>
+          <p class="me__links"><a class="btn" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0sVo5PVwtwB7n4wWdCJzXlbXUyqPAEZduID5yDgxgVaoXBt8LlJVOoidl87JthoUOoLEyzp7ba">Book a free call</a> <a href="https://www.linkedin.com/in/deepanshu-dhiman-b265281a5/" rel="noopener">LinkedIn profile</a></p>
+        </div>
+      </div>
+    </div>
   </section>
 
   <section id="process" aria-labelledby="h-process">
