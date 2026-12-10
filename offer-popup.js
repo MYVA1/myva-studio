@@ -9,7 +9,7 @@
     places:5,
     code:'FIRST15',
     end:'2027-01-01T23:59:59-05:00',
-    callHref:'https://myva.in/contact-us/?offer=first15',
+    callHref:'https://calendar.google.com/calendar/appointments/schedules/AcZssZ0sVo5PVwtwB7n4wWdCJzXlbXUyqPAEZduID5yDgxgVaoXBt8LlJVOoidl87JthoUOoLEyzp7ba',
     email:'rohan@myva.in',
     delayMs:12000,
     key:'myva_offer_v2'
