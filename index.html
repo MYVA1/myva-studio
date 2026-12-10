@@ -270,6 +270,19 @@ footer{border-top:1px solid var(--line);padding:var(--s8) 0 var(--s6)}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .js .develop:not(.is-on){filter:none;opacity:1}
 }
+
+/* pricing */
+.price{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s5);align-items:start}
+.price__col{display:grid;gap:var(--s4);border-top:1px solid var(--ink);padding-top:var(--s5)}
+.pk{border:1px solid var(--line);border-radius:var(--r-lg);padding:var(--s5)}
+.pk--pop{border:2px solid var(--brand)}
+.pk h4{margin:0;font:500 16px/1.3 var(--font-text)}
+.pk__price{margin:var(--s2) 0;font:400 40px/1 var(--font-display)}
+.pk__price span{font:400 15px/1 var(--font-text);color:var(--muted)}
+.pk__for{font-size:15px;color:var(--muted)}
+.price__gift{border:1.5px dashed var(--brand);border-radius:var(--r-lg);padding:var(--s4) var(--s5);margin:0 0 var(--s6);font-size:17px}
+.price__note{margin:var(--s6) 0 var(--s5);color:var(--muted);font-size:15px;max-width:760px}
+@media(max-width:900px){.price{grid-template-columns:1fr}}
 </style>
 <script>document.documentElement.classList.add("mo-js");setTimeout(function(){document.documentElement.classList.add("mo-safe")},2500)</script>
 <link rel="modulepreload" href="kit/moments/moments.js"><link rel="modulepreload" href="kit/moments/lib.js"><link rel="modulepreload" href="kit/moments/picture-develops/moment.js">
@@ -298,6 +311,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
     <nav class="nav__links" id="menu" aria-label="Main">
       <a href="#work">Work</a>
       <a href="#build">Services</a>
+      <a href="#pricing">Pricing</a>
       <a href="#process">Process</a>
       <a href="/video-editing">Video editing</a>
       <a href="#faq">Questions</a>
@@ -338,9 +352,9 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
     <div class="wrap">
       <div class="head"><h2 id="h-work">Client projects</h2><p>Stores, sites and systems we built for real clients.</p></div>
       <div class="work">
-        <a class="card" href="https://myva.in/our-work/">
+        <a class="card" href="#case-glady">
           <span class="card__img"><img src="assets/work/glady-800.webp" srcset="assets/work/glady-800.webp 800w, assets/work/glady-1600.webp 1600w" sizes="(max-width:900px) 92vw, 628px" width="800" height="410" loading="lazy" alt="It's Me Glady online store home page"></span>
-          <span class="card__body"><span class="label">Online store</span><h3>It’s Me Glady</h3><p>A Shopify build from scratch, with collections that organize themselves as the catalogue grows.</p><span class="card__more">Read the project →</span></span>
+          <span class="card__body"><span class="label">Online store</span><h3>It’s Me Glady</h3><p>A Shopify build from scratch, with collections that organize themselves as the catalogue grows.</p><span class="card__more">See the project →</span></span>
         </a>
         <a class="card" href="https://fijiwildflowersbakery.com/" rel="noopener">
           <span class="card__img"><img src="assets/work/fiji-order-800.webp" srcset="assets/work/fiji-order-800.webp 800w, assets/work/fiji-order-1600.webp 1600w" sizes="(max-width:900px) 92vw, 628px" width="800" height="451" loading="lazy" alt="Order form of Fiji Wildflower Micro Bakery showing a running total"></span>
@@ -348,8 +362,8 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
         </a>
       </div>
       <ul class="plist" aria-label="More projects">
-        <li><a href="https://myva.in/our-work/"><span class="plist__img"><img src="assets/work/solid-home-400.webp" srcset="assets/work/solid-home-400.webp 400w, assets/work/solid-home-800.webp 800w" sizes="(max-width:900px) 92vw, 190px" width="800" height="411" loading="lazy" alt="Solid Ground Movement home page with a soft photograph and a Book now button"></span><span class="plist__name"><b>Solid Ground Movement</b><span class="label">Website and SEO</span></span><span class="plist__text">A multi-page site with booking, on-page SEO and a Google Business Profile for local search.</span><span class="plist__go">Read the project →</span></a></li>
-        <li><a href="https://myva.in/our-work/"><span class="plist__img"><img src="assets/work/command-center-400.webp" srcset="assets/work/command-center-400.webp 400w, assets/work/command-center-800.webp 800w" sizes="(max-width:900px) 92vw, 190px" width="800" height="372" loading="lazy" alt="Command center dashboard in Google Sheets with pipeline, call list, escrows and Q4 scoreboard (demo data)"></span><span class="plist__name"><b>Real estate team</b><span class="label">Business system · Version 2</span></span><span class="plist__text">A live command center: the CRM, Instagram and Facebook sync into one dashboard, with a daily briefing email and ChatGPT on top.</span><span class="plist__go">Read the project →</span></a></li>
+        <li><a href="https://www.solidgroundmovement.com/" rel="noopener"><span class="plist__img"><img src="assets/work/solid-home-400.webp" srcset="assets/work/solid-home-400.webp 400w, assets/work/solid-home-800.webp 800w" sizes="(max-width:900px) 92vw, 190px" width="800" height="411" loading="lazy" alt="Solid Ground Movement home page with a soft photograph and a Book now button"></span><span class="plist__name"><b>Solid Ground Movement</b><span class="label">Website and SEO</span></span><span class="plist__text">A multi-page site with booking, on-page SEO and a Google Business Profile for local search.</span><span class="plist__go">Visit the site →</span></a></li>
+        <li><a href="#case-command"><span class="plist__img"><img src="assets/work/command-center-400.webp" srcset="assets/work/command-center-400.webp 400w, assets/work/command-center-800.webp 800w" sizes="(max-width:900px) 92vw, 190px" width="800" height="372" loading="lazy" alt="Command center dashboard in Google Sheets with pipeline, call list, escrows and Q4 scoreboard (demo data)"></span><span class="plist__name"><b>Real estate team</b><span class="label">Business system · Version 2</span></span><span class="plist__text">A live command center: the CRM, Instagram and Facebook sync into one dashboard, with a daily briefing email and ChatGPT on top.</span><span class="plist__go">See the project →</span></a></li>
         <li><a href="https://bkmuu.in/" rel="noopener"><span class="plist__img"><img src="assets/work/bkmuu-400.webp" srcset="assets/work/bkmuu-400.webp 400w, assets/work/bkmuu-800.webp 800w" sizes="(max-width:900px) 92vw, 190px" width="800" height="425" loading="lazy" alt="BKMUU website home page"></span><span class="plist__name"><b>BKMUU</b><span class="label">Website and IT support</span></span><span class="plist__text">A website plus the domain, hosting and organizational email behind it, with ongoing technical support.</span><span class="plist__go">Visit the site →</span></a></li>
       </ul>
     </div>
@@ -387,9 +401,19 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
     </div>
   </section>
 
+  <section id="pricing" aria-labelledby="h-price" style="padding-top:0">
+    <div class="wrap">
+      <div class="head"><h2 id="h-price">Pricing</h2><p>One-time build fees in USD. You get a fixed quote after a free call.</p></div>
+      <p class="price__gift" data-offer-end="2027-01-02T04:59:59Z"><b>This New Year, gift yourself a website.</b> 15% off our build fee for our first 5 new website or store clients who book by 1 January 2027. Code <b>FIRST15</b>.</p>
+      <div class="price"><div class="price__col"><h3>Websites</h3><div class="pk"><h4>One page</h4><p class="pk__price"><span>From</span> $499</p><p class="pk__for">One page with a contact or order form</p></div><div class="pk pk--pop"><h4>Business</h4><p class="pk__price"><span>From</span> $1,200</p><p class="pk__for">Up to 5 pages, SEO setup, booking or contact form</p></div><div class="pk"><h4>Plus</h4><p class="pk__price"><span>From</span> $2,200</p><p class="pk__for">Up to 10 pages, blog and local SEO</p></div></div><div class="price__col"><h3>Online stores</h3><div class="pk"><h4>Launch</h4><p class="pk__price"><span>From</span> $900</p><p class="pk__for">Shopify, up to 25 products, payments and shipping</p></div><div class="pk"><h4>Growth</h4><p class="pk__price"><span>From</span> $1,800</p><p class="pk__for">Up to 100 products, collections and subscriptions</p></div></div><div class="price__col"><h3>Business systems</h3><div class="pk"><h4>Dashboard</h4><p class="pk__price"><span>From</span> $400</p><p class="pk__for">One Google Sheets dashboard or tracker</p></div><div class="pk"><h4>CRM and automation</h4><p class="pk__price"><span>From</span> $1,200</p><p class="pk__for">Data sync and a daily email summary</p></div></div></div>
+      <p class="price__note">Every build includes 30 days of support. After that, an optional care plan is $49 or $99 a month for updates, backups and small changes. Domain, hosting, Shopify plan and apps are billed separately.</p>
+      <a class="btn" href="https://myva.in/contact-us/">Book a free call</a>
+    </div>
+  </section>
+
   <section id="cases" aria-labelledby="h-cases" style="padding-top:0">
     <div class="wrap">
-      <div class="head"><h2 id="h-cases">Three projects in detail</h2><p>What the client needed, and what we delivered.</p></div>
+      <div class="head"><h2 id="h-cases">Projects in detail</h2><p>What the client needed, and what we delivered.</p></div>
       <div class="cases">
         <article class="case">
           <figure class="case__media frame" data-moment="picture-develops"><img src="assets/work/fiji-order-1600.webp" srcset="assets/work/fiji-order-800.webp 800w, assets/work/fiji-order-1600.webp 1600w" sizes="(max-width:900px) 92vw, 760px" width="1600" height="902" loading="lazy" alt="Fiji Wildflower Micro Bakery order form with a running total"></figure>
@@ -400,20 +424,29 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
             <a class="link" href="https://fijiwildflowersbakery.com/" rel="noopener">Visit the site</a>
           </div>
         </article>
-        <article class="case">
+        <article class="case" id="case-solid">
           <figure class="case__media frame"><img src="assets/work/solid-home-1600.webp" srcset="assets/work/solid-home-800.webp 800w, assets/work/solid-home-1600.webp 1600w" sizes="(max-width:900px) 92vw, 760px" width="1600" height="822" loading="lazy" alt="Solid Ground Movement home page with a soft photograph and a Book now button"></figure>
           <div class="case__text">
             <span class="label">Website and SEO · Solid Ground Movement</span>
             <h3>A full studio site, built to be found</h3>
             <ul><li>Multi-page site with booking</li><li>On-page SEO</li><li>Google Business Profile for local search</li></ul>
+            <a class="link" href="https://www.solidgroundmovement.com/" rel="noopener">Visit the site</a>
           </div>
         </article>
-        <article class="case">
+        <article class="case" id="case-command">
           <figure class="case__media frame"><img src="assets/work/command-center-1600.webp" srcset="assets/work/command-center-800.webp 800w, assets/work/command-center-1600.webp 1600w" sizes="(max-width:900px) 92vw, 760px" width="1600" height="744" loading="lazy" alt="Command center dashboard with pipeline, GCI, escrows, call list and Q4 scoreboard (demo data)"></figure>
           <div class="case__text">
             <span class="label">Business system · Real estate team · Version 2</span>
             <h3>A command center that runs the whole business</h3>
             <ul><li>Lofty CRM, Instagram and Facebook sync on their own</li><li>An 8 AM briefing email with a daily call list</li><li>Ask ChatGPT about the business in plain English (read-only)</li></ul>
+          </div>
+        </article>
+        <article class="case" id="case-glady">
+          <figure class="case__media frame"><img src="assets/work/glady-1600.webp" srcset="assets/work/glady-800.webp 800w, assets/work/glady-1600.webp 1600w" sizes="(max-width:900px) 92vw, 760px" width="1600" height="820" loading="lazy" alt="It's Me Glady online store home page"></figure>
+          <div class="case__text">
+            <span class="label">Online store · It's Me Glady</span>
+            <h3>A Shopify store built from scratch</h3>
+            <ul><li>Shopify build from the ground up</li><li>Collections that organize themselves</li><li>Ready to grow with the catalogue</li></ul>
           </div>
         </article>
       </div>
@@ -488,6 +521,9 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
         <div><h3>Do I see the design before it is built?</h3><p>Yes. You approve a visual design before any code is written, then review a preview link on any device.</p></div>
         <div><h3>Which platforms do you build on?</h3><p>Websites on WordPress, Wix, Squarespace or your preferred platform, stores on Shopify, and business systems in Google Sheets with Apps Script.</p></div>
         <div><h3>What happens after launch?</h3><p>You get 30 days of support, and we can keep managing the site for you.</p></div>
+        <div><h3>How much does it cost?</h3><p>Websites start at $499, Shopify stores at $900 and Google Sheets systems at $400. See <a href="#pricing">pricing</a>. You get a fixed quote before we start.</p></div>
+        <div><h3>What does it cost after the 30 days?</h3><p>Nothing unless you want help. The optional care plan is $49 or $99 a month.</p></div>
+        <div><h3>Who will I be working with?</h3><p>Rohan (Deepanshu Dhiman) at MyVA Studio, part of MyVA. <a href="https://www.linkedin.com/in/deepanshu-dhiman-b265281a5/" rel="noopener">See the LinkedIn profile</a>.</p></div>
         <div><h3>What do you need from me?</h3><p>Your approvals and feedback. We handle the rest.</p></div>
         <div><h3>What happens on the first call?</h3><p>It takes 15 minutes. We learn about your business, your goals and what you want the site to do. There is no obligation.</p></div>
       </div>
@@ -542,5 +578,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 })();
 </script>
 <script type="module" src="kit/moments/moments.js"></script>
+<script>(function(){var g=document.querySelector('.price__gift');if(g&&Date.now()>Date.parse(g.getAttribute('data-offer-end')))g.remove();})();</script>
+<script src="/offer-popup.js" defer></script>
 </body>
 </html>
