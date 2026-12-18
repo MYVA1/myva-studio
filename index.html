@@ -68,8 +68,8 @@ p{margin:0;text-wrap:pretty}
 .nav{position:fixed;inset:0 0 auto 0;height:var(--nav);background:var(--bg);border-bottom:1px solid var(--line);z-index:30}
 .nav .wrap{height:100%;display:flex;align-items:center;gap:var(--s5)}
 .brand{display:flex;align-items:center;gap:var(--s3);text-decoration:none;min-height:44px}
-.brand img{height:40px;width:40px;mix-blend-mode:multiply}
-.brand span{font:400 22px/1 var(--font-display);color:var(--muted);padding-left:var(--s3);border-left:1px solid var(--line)}
+.brand img{height:40px;width:auto}
+.brand span{font:400 22px/1 var(--font-display);color:var(--ink,#1c1a17)}
 .nav__links{display:flex;align-items:center;gap:var(--s6)}
 .nav__links a:not(.btn){white-space:nowrap;font-size:15px;font-weight:500;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;position:relative}
 .nav__links a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:8px;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .25s var(--ease)}
@@ -310,7 +310,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="MyVA Studio, back to top"><img src="assets/work/logo-120.png" alt="MyVA" width="120" height="120"><span>Studio</span></a>
+    <a class="brand" href="#top" aria-label="MyVA Studio, back to top"><img src="assets/work/logo-mark.svg" alt="MyVA" width="44" height="40"><span>MyVA Studio</span></a>
     <nav class="nav__links" id="menu" aria-label="Main">
       <a href="#work">Work</a>
       <a href="#build">Services</a>
@@ -568,7 +568,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 <footer>
   <div class="wrap">
     <div class="foot">
-      <a class="brand" href="#top" aria-label="MyVA Studio, back to top"><img src="assets/work/logo-120.png" alt="MyVA" width="120" height="120" loading="lazy"><span>Studio</span></a>
+      <a class="brand" href="#top" aria-label="MyVA Studio, back to top"><img src="assets/work/logo-mark.svg" alt="MyVA" width="44" height="40" loading="lazy"><span>MyVA Studio</span></a>
       <nav aria-label="Footer">
         <a href="#work">Work</a><a href="#build">Services</a><a href="/video-editing">Video editing</a><a href="https://myva.in/">MyVA virtual assistants</a><a href="https://myva.in/privacy-policy/">Privacy Policy</a><a href="https://myva.in/terms-of-service/">Terms of Service</a>
       </nav>
