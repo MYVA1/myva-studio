@@ -432,12 +432,12 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
     <li data-n="2">We set everything up</li>
     <li data-n="3">We make your first Reel together</li>
     <li data-n="4">You make your own, and we are one message away</li></ul></div>
-  <div class="ai-card ai-dark"><h3>Christmas offer: early-access setup</h3>
-    <div class="ai-price"><s class="ai-was">$999</s> $499 <small>one time</small></div>
-    <ul style="margin-top:18px"><li>Christmas offer for our first 3 clients, ends December 25</li><li>After the offer, the setup price is $999</li><li>Optional Care plan from $50 a month</li><li>You need your own paid Claude plan</li><li>Software fees are separate</li><li>This offer is separate from the 25% off on monthly plans</li></ul>
+  <div class="ai-card ai-dark"><h3 id="ai-h">Christmas offer: early-access setup</h3>
+    <div class="ai-price" id="ai-p"><s class="ai-was">$999</s> $499 <small>one time</small></div>
+    <ul style="margin-top:18px"><li class="ai-xmas">Christmas offer for our first 3 clients, ends December 25</li><li class="ai-xmas">After the offer, the setup price is $999</li><li>Optional Care plan from $50 a month</li><li>You need your own paid Claude plan</li><li>Software fees are separate</li><li class="ai-xmas">This offer is separate from the 25% off on monthly plans</li></ul>
     <p class="ai-guar"><b>First Reel guarantee.</b> If we can't get your first Reel working in your own setup, we refund your setup fee in full.</p>
     <p class="ai-fine">Applies within 14 days of setup, when you have given us your footage and a paid Claude plan. Software and Claude plan fees are not refundable.</p>
-    <a class="btn" style="margin-top:18px" href="mailto:rohan@myva.in?subject=Early%20access%3A%20AI%20video%20setup">Ask for early access</a>
+    <a class="btn" style="margin-top:18px" href="https://docs.google.com/forms/d/e/1FAIpQLSeKcHcbvwklafaamB-4CmWz3_GMBYP7OB3hTcoDGLd4fPXP0g/viewform" target="_blank" rel="noopener">Ask for early access</a>
     <p class="ai-note">We are setting up our first 3 clients now. Ask for a free call before you decide.</p></div>
 </div>
 </div></section>
@@ -623,6 +623,12 @@ document.documentElement.classList.add("js");
   (function(){
     var now=Date.now();
     var t1=Date.UTC(2026,11,26,4,59,59),t2=Date.UTC(2027,0,1,4,59,59); // end of 25 Dec, end of 31 Dec (ET)
+    if(now>t1){ // Christmas offer is over: show the regular setup price
+      var h=document.getElementById("ai-h"),pr=document.getElementById("ai-p");
+      if(h)h.textContent="AI video setup";
+      if(pr)pr.innerHTML='$999 <small>one time</small>';
+      document.querySelectorAll(".ai-xmas").forEach(function(el){el.remove()});
+    }
     var off=now<=t1?25:(now<=t2?20:0);
     if(!off)return;
     var end=off===25?"Dec 25":"Dec 31", name=off===25?"Christmas offer":"New Year offer";
