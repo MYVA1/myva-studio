@@ -2,7 +2,7 @@
    TO STOP IT EARLY (all 5 places taken): set enabled to false here and delete the price__offer line in index.html. */
 (function(){
   var enabled=true, end=Date.parse('2027-01-01T23:59:59-05:00'), code='FIRST15';
-  var call='https://calendar.google.com/calendar/appointments/schedules/AcZssZ0sVo5PVwtwB7n4wWdCJzXlbXUyqPAEZduID5yDgxgVaoXBt8LlJVOoidl87JthoUOoLEyzp7ba';
+  var call='#pricing';
   var header=document.querySelector('header.nav');
   if(!enabled||!header||Date.now()>=end) return;
   try{ if(sessionStorage.getItem('myva_bar_closed')) return; }catch(e){}
@@ -21,7 +21,7 @@
   bar.innerHTML='<span class="ob-big">15% off</span><span class="ob-txt">the build fee for our first 5 new website or store clients</span>'+
     '<button type="button" class="ob-code" aria-label="Copy code '+code+'">'+code+' ⧉</button>'+
     '<span class="ob-time" title="Time left to book"></span>'+
-    '<a class="ob-go" target="_blank" rel="noopener" href="'+call+'">Book free call →</a>'+
+    '<a class="ob-go" href="'+call+'">Book free call →</a>'+
     '<button type="button" class="ob-x" aria-label="Close offer">×</button>';
   header.parentNode.insertBefore(bar,header);
   var time=bar.querySelector('.ob-time'), copy=bar.querySelector('.ob-code');
