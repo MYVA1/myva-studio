@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google Sheets CRM &amp; Dashboard, Built for You | MyVA Studio</title>
+<meta name="description" content="A custom Google Sheets CRM or dashboard for small teams, from $400. Lead sync, a daily call list by email and real estate pipelines. See a working example.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any"><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#f7f4ee">
+<link rel="canonical" href="https://studio.myva.in/google-sheets-crm">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Google Sheets CRM &amp; Dashboard, Built for You | MyVA Studio">
+<meta property="og:description" content="A custom Google Sheets CRM or dashboard for small teams, from $400. Lead sync, a daily call list by email and real estate pipelines. See a working example.">
+<meta property="og:url" content="https://studio.myva.in/google-sheets-crm">
+<meta property="og:image" content="https://studio.myva.in/og-card-2.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Google Sheets CRM &amp; Dashboard, Built for You | MyVA Studio">
+<meta name="twitter:description" content="A custom Google Sheets CRM or dashboard for small teams, from $400. Lead sync, a daily call list by email and real estate pipelines. See a working example.">
+<meta name="twitter:image" content="https://studio.myva.in/og-card-2.jpg">
+<link rel="preload" href="/fonts/instrument-serif-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+[{"@context":"https://schema.org","@type":"Service","name":"Google Sheets CRM and dashboards","serviceType":"Google Sheets CRM and dashboards","url":"https://studio.myva.in/google-sheets-crm","description":"A custom Google Sheets CRM or dashboard for small teams, from $400. Lead sync, a daily call list by email and real estate pipelines. See a working example.","areaServed":["US","CA"],"provider":{"@type":"Organization","name":"MyVA Studio","url":"https://studio.myva.in/","logo":"https://studio.myva.in/logo-512.png"},"offers":{"@type":"Offer","priceCurrency":"USD","price":"400","priceSpecification":{"@type":"PriceSpecification","priceCurrency":"USD","minPrice":"400"},"url":"https://studio.myva.in/google-sheets-crm"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Studio","item":"https://studio.myva.in/"},{"@type":"ListItem","position":2,"name":"Google Sheets CRM","item":"https://studio.myva.in/google-sheets-crm"}]}]
+</script>
+<style>
+@font-face{font-family:'Instrument Sans';font-style:normal;font-weight:400 600;font-display:swap;src:url(/fonts/instrument-sans-latin.woff2) format('woff2')}
+@font-face{font-family:'Instrument Serif';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/instrument-serif-latin.woff2) format('woff2')}
+:root{--bg:#f7f4ee;--card:#fdfbf7;--raised:#efe9df;--text:#1f1b16;--text-2:#4a4238;--text-3:#6b6256;--hair:rgba(31,27,22,.12);--accent:#0649a8;--accent-hover:#053d8a;
+--sans:'Instrument Sans',system-ui,-apple-system,'Segoe UI',sans-serif;--serif:'Instrument Serif',Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 18px/1.7 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--accent)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--card);padding:10px 16px;border-radius:8px;z-index:200}.skip:focus{left:12px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+nav.top{position:sticky;top:0;z-index:60;background:rgba(247,244,238,.9);border-bottom:1px solid var(--hair)}
+nav.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-height:44px;color:var(--text)}
+.brand img{display:block;height:38px;width:auto}
+.brand span{font:400 22px/1 var(--serif)}
+.links{display:flex;align-items:center;gap:6px}
+.links a{white-space:nowrap}
+.links a:not(.btn){text-decoration:none;color:var(--text-2);font-size:15px;padding:12px 10px;border-radius:8px;min-height:44px;display:inline-flex;align-items:center}
+article{max-width:740px;margin:0 auto;padding:40px 20px 80px}
+.crumbs{font-size:15px;color:var(--text-3);margin-bottom:22px}
+.crumbs a{color:var(--text-2);display:inline-flex;align-items:center;min-height:44px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.01em;line-height:1.12}
+h1{font-size:clamp(38px,5.4vw,60px);margin:0 0 18px}
+h2{font-size:clamp(28px,3.4vw,38px);margin:56px 0 16px}
+h3{font-size:24px;margin:34px 0 10px}
+p,ul{margin:0 0 18px}
+li{margin-bottom:8px}
+.byline{color:var(--text-2);font-size:16px;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);padding:12px 0;margin-bottom:30px}
+.tbl{overflow-x:auto;margin:0 0 22px;border:1px solid var(--hair);border-radius:14px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.5}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--hair);vertical-align:top}
+th{background:var(--raised);font-weight:600}
+tr:last-child td{border-bottom:0}
+.cta{margin-top:48px;padding:30px;border-radius:20px;background:#1f1b16;color:#efe9de;text-align:center}
+.cta p{margin:0 0 16px}.cta .small{margin:12px 0 0;font-size:15px;color:#c9c3b8}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;border-radius:999px;font:600 16px/1 var(--sans);text-decoration:none;color:#fff;background:var(--accent)}
+.btn:hover{background:var(--accent-hover)}
+footer{padding:36px 0 56px;color:var(--text-2);font-size:15px;border-top:1px solid var(--hair)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer nav{display:flex;gap:6px 18px;flex-wrap:wrap}
+footer a{padding:10px 0;display:inline-block;color:inherit}
+@media(max-width:600px){.links a.hide-sm{display:none}.links .btn{padding:0 18px;font-size:15px}.brand span{display:none}}
+.shot{margin:28px 0 8px}.shot img{display:block;width:100%;height:auto;border:1px solid var(--hair);border-radius:14px}.shot figcaption{margin-top:10px;font-size:15px;color:var(--text-3)}
+</style>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-3ESG9XKSZ1',{anonymize_ip:true});
+// GA4 loads after the first interaction or 4 s after page load, so it does not compete with the first paint. Queued events are sent when it loads.
+(function(){var done=false;function load(){if(done)return;done=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-3ESG9XKSZ1';document.head.appendChild(s)}['pointerdown','keydown','touchstart','scroll'].forEach(function(t){addEventListener(t,load,{once:true,passive:true})});addEventListener('load',function(){setTimeout(load,4000)})})();
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.btn,[data-plan],#copy-mail');if(a)gtag('event','cta_click',{label:(a.getAttribute('data-plan')||a.id||a.textContent.trim()).slice(0,40)})});</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="top" aria-label="Main"><div class="wrap">
+  <a class="brand" href="/" aria-label="MyVA Studio home"><img src="/assets/work/logo-mark.svg" alt="MyVA Studio" width="42" height="38"><span>MyVA Studio</span></a>
+  <div class="links"><a class="hide-sm" href="/#work">Work</a><a href="/video-editing">Video editing</a><a class="btn" href="/#pricing">See prices</a></div>
+</div></nav>
+<main id="main"><article>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Studio</a> › <span aria-current="page">Google Sheets CRM</span></nav>
+<h1>A Google Sheets CRM, built around how you work</h1>
+<p class="byline">By Rohan (Deepanshu Dhiman), MyVA Studio · <a href="https://www.linkedin.com/in/deepanshu-dhiman-b265281a5/" target="_blank" rel="noopener">LinkedIn</a> · Updated <time datetime="2026-12-27">27 December 2026</time></p>
+<p>If your leads live in five places, a new app is rarely the answer. A well-built Google Sheet that fills itself in often is. We build CRMs and dashboards in Google Sheets for small teams, from $400.</p><figure class="shot"><img src="/assets/work/command-center-800.webp" srcset="/assets/work/command-center-800.webp 800w, /assets/work/command-center-1600.webp 1600w" sizes="(max-width:760px) 92vw, 700px" width="800" height="372" alt="Google Sheets command center for a real estate team with pipeline, call list and scoreboard, shown with demo data"><figcaption>A command center we built for a real estate team, shown with demo data.</figcaption></figure><h2>A real example: a real estate command center</h2><ul>
+<li><strong>The CRM syncs on its own.</strong> Data from Lofty, Instagram and Facebook arrives without copy and paste.</li>
+<li><strong>An 8 AM email</strong> tells the agent who to call that day.</li>
+<li><strong>One scoreboard</strong> shows pipeline, commission income, escrows and the quarter’s goal.</li>
+<li><strong>Plain English questions.</strong> The team can ask ChatGPT about the business, and it can read the data but not change it.</li>
+</ul><h2>Is a Google Sheets CRM enough for you?</h2><div class="tbl"><table>
+<thead><tr><th>A sheet fits when</th><th>A CRM app fits better when</th></tr></thead>
+<tbody>
+<tr><td>One to a few people use it</td><td>A large sales team works in it all day</td></tr>
+<tr><td>You want your own columns and stages</td><td>You need calling and texting built in</td></tr>
+<tr><td>You already work in Google Workspace</td><td>You need detailed user permissions</td></tr>
+<tr><td>You want a daily summary, not another login</td><td>You store sensitive records with legal rules</td></tr>
+</tbody>
+</table></div><p>If a CRM app suits you better, we will tell you on the call. You can also keep your CRM and use a sheet on top of it as the dashboard.</p><h2>What we can build</h2><ul>
+<li>Lead tracker with stages, next step and follow-up dates</li>
+<li>Real estate pipeline: listings, escrows, commission and call list</li>
+<li>Sales, order or content dashboard</li>
+<li>Sync between a CRM, a form and your sheet, where the tool allows it</li>
+<li>A daily or weekly summary by email</li>
+<li>Simple buttons and reminders with Google Apps Script</li>
+</ul><h2>What it costs</h2><div class="tbl"><table>
+<thead><tr><th>Build</th><th>From</th><th>Includes</th></tr></thead>
+<tbody>
+<tr><td>Dashboard</td><td>$400</td><td>One dashboard or tracker in Google Sheets</td></tr>
+<tr><td>CRM and automation</td><td>$1,200</td><td>Data sync between your tools and a daily email summary</td></tr>
+</tbody>
+</table></div><p>You get a fixed quote before we start. You pay 50% when you approve the design and 50% at launch. Payments are not refundable, so you see the design first. Every build includes 30 days of support, and you own the sheet completely.</p><h2>Questions</h2><h3>Do you sell a template?</h3><p>No. We build the sheet around your own stages and tools. If a free template already covers what you do, use the template.</p><h3>Which tools can it connect to?</h3><p>It depends on what each tool allows. Tell us which ones you use and we will check before you pay anything.</p><h3>Who can see my data?</h3><p>You own the sheet, and you choose who has access.</p>
+<div class="cta"><p>Tell us which tools you use and we will show you what it could look like.</p><a class="btn" href="/#pricing">See your price and book a free call</a><p class="small">You pay nothing until you like the design.</p></div>
+<p style="margin-top:36px">Also from the studio: <a href="/bakery-website-design">Bakery website design</a> · <a href="/yoga-studio-website-design">Yoga and movement studio websites</a> · <a href="/shopify-store-setup">Shopify store setup</a></p>
+</article></main>
+<footer><div class="wrap"><span>© MyVA Studio. All prices in USD.<br>MyVA Virtual Assistant, 8 Redwater Dr, Etobicoke, ON M9W 1Z6, Canada</span>
+  <nav aria-label="Footer"><a href="/">Studio home</a><a href="/video-editing">Video editing</a><a href="/guides/">Guides</a><a href="https://myva.in/privacy-policy/">Privacy policy</a><a href="https://myva.in/terms-of-service/">Terms of service</a><a href="mailto:rohan@myva.in">rohan@myva.in</a></nav></div></footer>
+</body>
+</html>
