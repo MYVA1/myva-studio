@@ -92,37 +92,13 @@ section{padding:var(--s9) 0}
 .hero__text{grid-column:1/7}
 .hero__text h1{margin-bottom:var(--s5)}
 .hero__lead{font-size:var(--t-lead);line-height:1.5;max-width:34em;margin-bottom:var(--s6)}
+.hero__promise{font:400 clamp(25px,2.1vw,33px)/1.2 var(--font-display);color:var(--brand);margin-bottom:var(--s4);text-wrap:balance}
 .hero__shot{grid-column:7/13;margin:0}
 .hero__shot img{width:100%;height:auto}
 .frame{border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;background:#fff}
 .hero__facts{grid-column:1/13;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s5);margin-top:var(--s6);padding-top:var(--s5);border-top:1px solid var(--line);list-style:none;margin-left:0;margin-bottom:0;padding-left:0}
 .hero__facts li{font-size:16px;line-height:1.45}
 .hero__facts b{display:block;font:400 var(--t-h3)/1.15 var(--font-display);margin-bottom:var(--s1)}
-
-/* work */
-.work{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--s5)}
-.work .card{grid-column:span 6}
-.plist{list-style:none;margin:var(--s7) 0 0;padding:0}
-.plist li{border-top:1px solid var(--line)}
-.plist li:last-child{border-bottom:1px solid var(--line)}
-.plist a{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--s5);align-items:center;padding:var(--s5) 0;text-decoration:none;transition:background .2s}
-.plist a:hover .plist__name b{color:var(--brand)}
-.plist__img{grid-column:span 2;aspect-ratio:16/10;overflow:hidden;border-radius:var(--r);border:1px solid var(--line);background:var(--surface)}
-.plist__img img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .5s var(--ease)}
-.plist a:hover .plist__img img{transform:scale(1.03)}
-.plist__name{grid-column:span 3;display:flex;flex-direction:column;gap:var(--s1)}
-.plist__name b{font:400 var(--t-h3)/1.15 var(--font-display);transition:color .2s}
-.plist__text{grid-column:span 5;font-size:16px}
-.plist__go{grid-column:span 2;font-weight:500;font-size:15px;color:var(--brand);text-align:right}
-.card{display:flex;flex-direction:column;text-decoration:none;border:1px solid var(--line);border-radius:var(--r-lg);background:#fff;overflow:hidden;transition:transform .25s var(--ease),border-color .25s}
-.card:hover{transform:translateY(-2px);border-color:rgba(26,23,20,.35)}
-.card__img{aspect-ratio:16/10;overflow:hidden;background:var(--surface)}
-.card__img img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .5s var(--ease)}
-.card:hover .card__img img{transform:scale(1.03)}
-.card__body{padding:var(--s5);display:flex;flex-direction:column;gap:var(--s2);flex:1}
-
-.card__body p{font-size:16px;color:var(--ink)}
-.card__more{margin-top:auto;padding-top:var(--s3);font-weight:500;font-size:15px;color:var(--brand)}
 
 /* services */
 .build{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--s5)}
@@ -132,7 +108,7 @@ section{padding:var(--s9) 0}
 .build ul{list-style:none;margin:0;padding:0;display:grid;gap:var(--s2)}
 .build li{padding:var(--s2) 0;border-bottom:1px solid var(--line);font-size:16px}
 .build .shot{aspect-ratio:16/10;border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;background:var(--surface)}
-.build .shot img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.build .shot img{width:100%;height:100%;object-fit:cover;object-position:left top}
 .build .on{font-size:15px;color:var(--muted)}
 .build .link{margin-top:auto;align-self:flex-start;min-height:44px;display:inline-flex;align-items:center}
 
@@ -140,19 +116,23 @@ section{padding:var(--s9) 0}
 .cases{display:grid;gap:var(--s9)}
 .case{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--s5);align-items:center}
 .case__media{grid-column:1/8;margin:0;aspect-ratio:1600/790}
-.case__media img{width:100%;height:100%;object-fit:cover}
+.case__media img{width:100%;height:100%;object-fit:cover;object-position:left top}
 .case__text{grid-column:8/13;padding-left:var(--s6);display:flex;flex-direction:column;gap:var(--s4)}
 .case:nth-child(even) .case__media{grid-column:6/13;grid-row:1}
 .case:nth-child(even) .case__text{grid-column:1/6;grid-row:1;padding:0 var(--s6) 0 0}
 .case__text ul{list-style:none;margin:0;padding:0}
 .case__text li{padding:var(--s3) 0;border-top:1px solid var(--line);font-size:16px}
 .case__text li:last-child{border-bottom:1px solid var(--line)}
+.case__text .link{align-self:flex-start}
+.case__quote{margin:var(--s2) 0 0;padding-top:var(--s5);border-top:1px solid var(--line)}
+.case__quote blockquote{margin:0 0 var(--s3);font:400 clamp(24px,2vw,29px)/1.22 var(--font-display);letter-spacing:-.008em;text-wrap:pretty}
+.case__quote a{text-underline-offset:4px}
 
 /* why */
 .why{background:var(--surface)}
 .why__grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--s5)}
 .why__head{grid-column:1/6;display:flex;flex-direction:column;gap:var(--s7)}
-.why__side{margin:0}
+.why__side{margin:0;max-width:380px}
 .rows{grid-column:7/13;list-style:none;margin:0;padding:0}
 .rows li{padding:var(--s5) 0;border-top:1px solid var(--line);display:grid;gap:var(--s1)}
 .rows li:last-child{border-bottom:1px solid var(--line)}
@@ -164,16 +144,6 @@ section{padding:var(--s9) 0}
 .steps .n{font:400 56px/1 var(--font-display);color:var(--brand)}
 .steps .who{font-size:13px;font-weight:500;color:var(--muted)}
 
-/* voices */
-.voices{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--s7) var(--s5);align-items:stretch}
-.voice--lead{grid-column:1/8;margin:0}
-.voice--lead blockquote{margin:0}
-.voice--lead .big{font:400 clamp(30px,3.4vw,50px)/1.12 var(--font-display);letter-spacing:-.012em;margin-bottom:var(--s5)}
-.voice--lead .more{font-size:var(--t-lead);color:var(--ink);max-width:34em}
-.voice--photo{grid-column:8/10;margin:0}
-.voice--photo img{width:100%;height:100%;min-height:320px;object-fit:cover;border-radius:var(--r-lg)}
-.voice--side{grid-column:10/13;margin:0;border-top:1px solid var(--ink);padding-top:var(--s5)}
-.voice--side blockquote{margin:0 0 var(--s4);font-size:18px;line-height:1.55}
 figcaption{font-size:15px;color:var(--muted)}
 figcaption b{color:var(--ink);font-weight:600}
 
@@ -197,8 +167,24 @@ figcaption b{color:var(--ink);font-weight:600}
 .close{text-align:left;padding:var(--s9) 0;display:flex;align-items:center}
 .close .wrap{width:calc(100% - var(--gut)*2)}
 .close__grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--s5);align-items:start}
-.close__text{grid-column:1/7}
-.close__shot{grid-column:8/13;margin:0}
+.close__text{grid-column:1/6}
+.close__talk{grid-column:1/6;grid-row:2;display:flex;flex-direction:column;align-items:flex-start}
+.close__grid{grid-template-rows:auto 1fr}
+.close .close__text p{margin-bottom:0}
+.ask{grid-column:7/13;grid-row:1/3;background:var(--bg);border:1px solid var(--line);border-radius:var(--r-lg);padding:var(--s6)}
+.ask form{display:grid;gap:var(--s5);margin:0}
+.ask__two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s5)}
+.ask label{display:grid;gap:var(--s2);font-size:16px;font-weight:500}
+.ask label i{font-style:normal;font-weight:400;color:var(--muted)}
+.ask input,.ask select{width:100%;min-width:0;min-height:48px;padding:0 var(--s3);font:400 16px/1.3 var(--font-text);color:var(--ink);background:#fff;border:1px solid rgba(26,23,20,.5);border-radius:var(--r)}
+.ask input:focus-visible,.ask select:focus-visible{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.ask .btn{width:100%;min-height:52px}
+.ask .btn[disabled]{opacity:.6;cursor:default}
+.ask__trap{position:absolute!important;left:-9999px}
+.close .ask p{font-size:15px;margin:0;color:var(--muted)}
+.close .ask .ask__error{color:#9c2b1b;font-weight:500}
+.ask__done{display:grid;gap:var(--s3);justify-items:start}.ask__done[hidden]{display:none}
+.close .ask .ask__done p{font-size:17px;color:var(--ink)}
 .close h2{max-width:14em;margin-bottom:var(--s5)}
 .close p{font-size:var(--t-lead);max-width:34em;margin-bottom:var(--s6)}
 footer{border-top:1px solid var(--line);padding:var(--s8) 0 var(--s6)}
@@ -225,8 +211,6 @@ footer{border-top:1px solid var(--line);padding:var(--s8) 0 var(--s6)}
   .hero>.wrap{height:auto;display:flex}
   .hero .grid{display:flex;flex-direction:column;justify-content:center;align-items:stretch;gap:var(--s5);width:100%;min-height:0}
   .hero__shot{flex:none;aspect-ratio:1000/690}
-  .work .card{grid-column:span 12}
-  .plist__img{grid-column:span 4}.plist__name{grid-column:span 8}.plist__text{grid-column:span 8;grid-column-start:5}.plist__go{grid-column:span 12;text-align:left}
   .head h2,.head p{grid-column:1/13}
   .build article{grid-column:span 12;padding-right:0}
   .build{row-gap:var(--s7)}
@@ -234,17 +218,16 @@ footer{border-top:1px solid var(--line);padding:var(--s8) 0 var(--s6)}
   .case__text,.case:nth-child(even) .case__text{padding:0}
   .case__text,.case:nth-child(even) .case__text{grid-column:1/13;grid-row:auto}
   .why__head,.rows{grid-column:1/13}
-  .close__text,.close__shot{grid-column:1/13}
+  .close__text,.ask,.close__talk{grid-column:1/13;grid-row:auto}
   .why__side{display:none}
   .steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s7) var(--s5)}
-  .voice--lead,.voice--side{grid-column:1/13}
-  .voice--photo{display:none}
   .video__text,.video__posters{grid-column:1/13}
   .faq h3,.faq p{grid-column:1/13}
   .foot .brand,.foot nav{grid-column:1/13}
 }
 @media (max-width:1000px){
   .nav__toggle{display:inline-flex;align-items:center}
+  .nav__end{margin-left:auto}
   .nav__links{position:fixed;inset:var(--nav) 0 0 0;background:var(--bg);flex-direction:column;align-items:stretch;gap:0;padding:var(--s5) var(--gut) var(--s7);overflow:auto;display:none}
   .nav__links.is-open{display:flex}
   .nav__links a:not(.btn){font:400 34px/1 var(--font-display);min-height:72px;border-bottom:1px solid var(--line)}
@@ -262,8 +245,9 @@ footer{border-top:1px solid var(--line);padding:var(--s8) 0 var(--s6)}
   .nav__links.is-open .menu-cta{display:inline-flex}
   .hero__facts{grid-template-columns:1fr;gap:var(--s4)}
   .row-actions .btn{width:100%}
-  .plist__img{grid-column:span 12}.plist__name,.plist__text{grid-column:span 12}
   .steps{grid-template-columns:1fr}
+  .ask{padding:var(--s5)}
+  .ask__two{grid-template-columns:1fr}
   .video__posters{grid-template-columns:repeat(3,minmax(0,1fr))}
   .legal{flex-direction:column}
   .close{padding:var(--s9) 0}
@@ -282,13 +266,13 @@ footer{border-top:1px solid var(--line);padding:var(--s8) 0 var(--s6)}
 .pk__price{margin:var(--s2) 0;font:400 40px/1 var(--font-display)}
 .pk__price span{font:400 15px/1 var(--font-text);color:var(--muted)}
 .pk__for{font-size:15px;color:var(--muted)}
+.pk__go{width:100%;margin-top:var(--s4);min-height:44px}
 .me{display:grid;grid-template-columns:280px minmax(0,1fr);gap:var(--s7,48px);align-items:center;max-width:920px}
 .me__photo{width:280px;height:280px;border-radius:50%;background:#fff;object-fit:cover}
 .me h2{margin:0 0 var(--s4)}
 .me p{margin:0 0 var(--s4);max-width:560px}
 .me__links{display:flex;flex-wrap:wrap;gap:var(--s5);align-items:center;margin-bottom:0}
 @media(max-width:700px){.me{grid-template-columns:1fr;gap:var(--s5);justify-items:center;text-align:center}.me__photo{width:220px;height:220px}.me__links{justify-content:center}}
-.price__gift{border:1.5px dashed var(--brand);border-radius:var(--r-lg);padding:var(--s4) var(--s5);margin:0 0 var(--s6);font-size:17px}
 .price__note{margin:var(--s6) 0 var(--s5);color:var(--muted);font-size:15px;max-width:760px}
 @media(max-width:900px){.price{grid-template-columns:1fr}}
 </style>
@@ -299,7 +283,7 @@ footer{border-top:1px solid var(--line);padding:var(--s8) 0 var(--s6)}
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.btn,a.link');if(a)gtag('event','cta_click',{label:(a.textContent||'').trim().slice(0,40)})});</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[
 {"@type":"ProfessionalService","name":"MyVA Studio","url":"https://studio.myva.in/","logo":"https://studio.myva.in/logo-512.png","image":"https://studio.myva.in/og-card-2.jpg","email":"rohan@myva.in","description":"Websites, online stores and business systems for small businesses.","parentOrganization":{"@type":"Organization","name":"MyVA","url":"https://myva.in/"}},
-{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Who owns the website?","acceptedAnswer":{"@type":"Answer","text":"You do. Ownership is full, and the site goes live on your own domain."}},{"@type":"Question","name":"Do I see the design before it is built?","acceptedAnswer":{"@type":"Answer","text":"Yes. You approve a visual design before any code is written, then review a preview link on any device."}},{"@type":"Question","name":"Which platforms do you build on?","acceptedAnswer":{"@type":"Answer","text":"Websites on WordPress, Wix, Squarespace or your preferred platform, stores on Shopify, and business systems in Google Sheets with Apps Script."}},{"@type":"Question","name":"What happens after launch?","acceptedAnswer":{"@type":"Answer","text":"You get 30 days of support, and we can keep managing the site for you."}},{"@type":"Question","name":"How much does it cost?","acceptedAnswer":{"@type":"Answer","text":"Websites start at $499, Shopify stores at $900 and Google Sheets systems at $400. See pricing. You get a fixed quote before we start."}},{"@type":"Question","name":"What does it cost after the 30 days?","acceptedAnswer":{"@type":"Answer","text":"Nothing unless you want help. The optional care plan is $49 or $99 a month."}},{"@type":"Question","name":"Who will I be working with?","acceptedAnswer":{"@type":"Answer","text":"Rohan (Deepanshu Dhiman) at MyVA Studio, part of MyVA. See the LinkedIn profile."}},{"@type":"Question","name":"What do you need from me?","acceptedAnswer":{"@type":"Answer","text":"Your approvals and feedback. We handle the rest."}},{"@type":"Question","name":"How long does it take, and how do I pay?","acceptedAnswer":{"@type":"Answer","text":"A one-page site is ready within 2 days, larger sites in 2 to 3 weeks and stores in 3 to 4 weeks. We meet, show you a demo, and you pay 50% only if you like it, then 50% at launch. Payments are not refundable. See timeline and payment."}},{"@type":"Question","name":"What happens on the first call?","acceptedAnswer":{"@type":"Answer","text":"It takes 15 minutes. We learn about your business, your goals and what you want the site to do. There is no obligation."}}]},
+{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Who owns the website?","acceptedAnswer":{"@type":"Answer","text":"You do. Ownership is full, and the site goes live on your own domain."}},{"@type":"Question","name":"Do I see the design before it is built?","acceptedAnswer":{"@type":"Answer","text":"Yes. You approve a visual design before any code is written, then review a preview link on any device."}},{"@type":"Question","name":"Which platforms do you build on?","acceptedAnswer":{"@type":"Answer","text":"Websites on WordPress, Wix, Squarespace or your preferred platform, stores on Shopify, and business systems in Google Sheets with Apps Script."}},{"@type":"Question","name":"What happens after launch?","acceptedAnswer":{"@type":"Answer","text":"You get 30 days of support, and we can keep managing the site for you."}},{"@type":"Question","name":"How much does it cost?","acceptedAnswer":{"@type":"Answer","text":"Websites start at $499, Shopify stores at $900 and Google Sheets systems at $400. See pricing. You get a fixed quote before we start."}},{"@type":"Question","name":"What does it cost after the 30 days?","acceptedAnswer":{"@type":"Answer","text":"Nothing unless you want help. The optional care plan is $49 or $99 a month."}},{"@type":"Question","name":"Who will I be working with?","acceptedAnswer":{"@type":"Answer","text":"Rohan (Deepanshu Dhiman) at MyVA Studio, part of MyVA. See the LinkedIn profile."}},{"@type":"Question","name":"What do you need from me?","acceptedAnswer":{"@type":"Answer","text":"Your approvals and feedback. We handle the rest."}},{"@type":"Question","name":"How long does it take, and how do I pay?","acceptedAnswer":{"@type":"Answer","text":"A one-page site is ready within 2 days, larger sites in 2 to 3 weeks and stores in 3 to 4 weeks. We meet, show you a demo, and you pay nothing until you approve the design. Then it is 50% to start and 50% at launch. Those payments are not refundable. See timeline and payment."}},{"@type":"Question","name":"What happens on the first call?","acceptedAnswer":{"@type":"Answer","text":"It takes 15 minutes. We learn about your business, your goals and what you want the site to do. There is no obligation."}}]},
 {"@type":"Person","name":"Deepanshu Dhiman","alternateName":"Rohan","image":"https://studio.myva.in/rohan-dhiman.webp","url":"https://studio.myva.in/#me","sameAs":["https://www.linkedin.com/in/deepanshu-dhiman-b265281a5/"],"worksFor":{"@type":"Organization","name":"MyVA Studio","url":"https://studio.myva.in/"}}
 ]}</script>
 </head>
@@ -334,10 +318,11 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
     <div class="wrap"><div class="grid">
       <div class="hero__text">
         <h1 id="h1">Websites and online stores for small businesses</h1>
-        <p class="hero__lead">MyVA Studio builds sites, Shopify stores and Google Sheets systems. You approve the design before any code is written, and you own everything at launch.</p>
+        <p class="hero__promise">See the design first. Pay only if you like it.</p>
+        <p class="hero__lead">We design your home page before you pay anything. Like it, and it is half to start and half at launch. Don’t like it, and you owe nothing.</p>
         <div class="row-actions">
-          <a class="btn" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0sVo5PVwtwB7n4wWdCJzXlbXUyqPAEZduID5yDgxgVaoXBt8LlJVOoidl87JthoUOoLEyzp7ba">Book a free call <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5"/></svg></a>
-          <a class="btn btn--secondary" href="#work">See our work</a>
+          <a class="btn" href="#contact">Get my free demo <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5"/></svg></a>
+          <a class="btn btn--secondary" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0sVo5PVwtwB7n4wWdCJzXlbXUyqPAEZduID5yDgxgVaoXBt8LlJVOoidl87JthoUOoLEyzp7ba">Book a free call</a>
         </div>
       </div>
       <figure class="hero__shot frame">
@@ -353,22 +338,52 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 
   <section id="work" aria-labelledby="h-work">
     <div class="wrap">
-      <div class="head"><h2 id="h-work">Client projects</h2><p>Stores, sites and systems we built for real clients.</p></div>
-      <div class="work">
-        <a class="card" href="#case-glady">
-          <span class="card__img"><img src="assets/work/glady-800.webp" srcset="assets/work/glady-800.webp 800w, assets/work/glady-1600.webp 1600w" sizes="(max-width:900px) 92vw, 628px" width="800" height="410" loading="lazy" alt="It's Me Glady online store home page"></span>
-          <span class="card__body"><span class="label">Online store · not live yet</span><h3>It’s Me Glady</h3><p>A Shopify build from scratch, with collections that organize themselves as the catalogue grows.</p><span class="card__more">See the project →</span></span>
-        </a>
-        <a class="card" href="https://fijiwildflowersbakery.com/" rel="noopener">
-          <span class="card__img"><img src="assets/work/fiji-order-800.webp" srcset="assets/work/fiji-order-800.webp 800w, assets/work/fiji-order-1600.webp 1600w" sizes="(max-width:900px) 92vw, 628px" width="800" height="451" loading="lazy" alt="Order form of Fiji Wildflower Micro Bakery showing a running total"></span>
-          <span class="card__body"><span class="label">Website and order form</span><h3>Fiji Wildflower Micro Bakery</h3><p>A one-page bakery site with an order form that shows a running total.</p><span class="card__more">Visit the site →</span></span>
-        </a>
+      <div class="head"><h2 id="h-work">Client projects</h2><p>What we built, and what the clients said about it.</p></div>
+      <div class="cases" id="reviews">
+        <article class="case" id="case-fiji">
+          <figure class="case__media frame" data-moment="picture-develops"><img src="assets/work/fiji-order-1600.webp" srcset="assets/work/fiji-order-800.webp 800w, assets/work/fiji-order-1600.webp 1600w" sizes="(max-width:900px) 92vw, 760px" width="1600" height="902" loading="lazy" alt="Fiji Wildflower Micro Bakery order form with a running total"></figure>
+          <div class="case__text">
+            <span class="label">Website and order form</span>
+            <h3>Fiji Wildflower Micro Bakery</h3>
+            <p>Menu, reviews and orders on one page. The order form adds up the total, and every order lands in the owner’s Google Sheet.</p>
+            <figure class="case__quote">
+              <blockquote>“He created an absolutely beautiful website for my bakery, and I honestly couldn’t be happier with the results!”</blockquote>
+              <figcaption><b>Shal Eshni</b>, owner · <a href="https://www.facebook.com/profile.php?id=100090542427956&amp;sk=reviews" rel="noopener">Read the review on Facebook</a></figcaption>
+            </figure>
+            <a class="link" href="https://fijiwildflowersbakery.com/" rel="noopener">Visit the site</a>
+          </div>
+        </article>
+        <article class="case" id="case-solid">
+          <figure class="case__media frame"><img src="assets/work/solid-home-1600.webp" srcset="assets/work/solid-home-800.webp 800w, assets/work/solid-home-1600.webp 1600w" sizes="(max-width:900px) 92vw, 760px" width="1600" height="822" loading="lazy" alt="Solid Ground Movement home page with a soft photograph and a Book now button"></figure>
+          <div class="case__text">
+            <span class="label">Website and SEO</span>
+            <h3>Solid Ground Movement</h3>
+            <p>A multi-page studio site with booking, on-page SEO and a Google Business Profile for local search.</p>
+            <figure class="case__quote">
+              <blockquote>“He’s made the design experience a breeze. He’s quick to respond, very thoughtful about planning out the process, and delivers on time if not sooner.”</blockquote>
+              <figcaption><b>Sophia Elle</b> · <a href="https://www.facebook.com/profile.php?id=100090542427956&amp;sk=reviews" rel="noopener">Read the review on Facebook</a></figcaption>
+            </figure>
+            <a class="link" href="https://www.solidgroundmovement.com/" rel="noopener">Visit the site</a>
+          </div>
+        </article>
+        <article class="case" id="case-kay">
+          <figure class="case__media frame"><img src="assets/work/kay-home-1000.webp" width="1000" height="494" loading="lazy" alt="Kay LaShell Sacred Healing home page with a green serif headline and a Book Appointment button"></figure>
+          <div class="case__text">
+            <span class="label">Website</span>
+            <h3>Kay LaShell Sacred Healing</h3>
+            <p>A calm site for a sound and breathwork practitioner, with circles, events and retreats in the menu and booking one tap away.</p>
+            <a class="link" href="https://www.kaylashellsacredhealing.com/" rel="noopener">Visit the site</a>
+          </div>
+        </article>
+        <article class="case" id="case-command">
+          <figure class="case__media frame"><img src="assets/work/command-center-1600.webp" srcset="assets/work/command-center-800.webp 800w, assets/work/command-center-1600.webp 1600w" sizes="(max-width:900px) 92vw, 760px" width="1600" height="744" loading="lazy" alt="Command center dashboard with pipeline, GCI, escrows, call list and Q4 scoreboard (demo data)"></figure>
+          <div class="case__text">
+            <span class="label">Business system, shown with demo data</span>
+            <h3>Command center for a real estate team</h3>
+            <ul><li>Lofty CRM, Instagram and Facebook sync on their own</li><li>An 8 AM briefing email with a daily call list</li><li>Ask ChatGPT about the business in plain English (read-only)</li></ul>
+          </div>
+        </article>
       </div>
-      <ul class="plist" aria-label="More projects">
-        <li><a href="https://www.solidgroundmovement.com/" rel="noopener"><span class="plist__img"><img src="assets/work/solid-home-400.webp" srcset="assets/work/solid-home-400.webp 400w, assets/work/solid-home-800.webp 800w" sizes="(max-width:900px) 92vw, 190px" width="800" height="411" loading="lazy" alt="Solid Ground Movement home page with a soft photograph and a Book now button"></span><span class="plist__name"><b>Solid Ground Movement</b><span class="label">Website and SEO</span></span><span class="plist__text">A multi-page site with booking, on-page SEO and a Google Business Profile for local search.</span><span class="plist__go">Visit the site →</span></a></li>
-        <li><a href="#case-command"><span class="plist__img"><img src="assets/work/command-center-400.webp" srcset="assets/work/command-center-400.webp 400w, assets/work/command-center-800.webp 800w" sizes="(max-width:900px) 92vw, 190px" width="800" height="372" loading="lazy" alt="Command center dashboard in Google Sheets with pipeline, call list, escrows and Q4 scoreboard (demo data)"></span><span class="plist__name"><b>Real estate team</b><span class="label">Business system · Version 2</span></span><span class="plist__text">A live command center: the CRM, Instagram and Facebook sync into one dashboard, with a daily briefing email and ChatGPT on top.</span><span class="plist__go">See the project →</span></a></li>
-        <li><a href="https://bkmuu.in/" rel="noopener"><span class="plist__img"><img src="assets/work/bkmuu-400.webp" srcset="assets/work/bkmuu-400.webp 400w, assets/work/bkmuu-800.webp 800w" sizes="(max-width:900px) 92vw, 190px" width="800" height="425" loading="lazy" alt="BKMUU website home page"></span><span class="plist__name"><b>BKMUU</b><span class="label">Website and IT support</span></span><span class="plist__text">A website plus the domain, hosting and organizational email behind it, with ongoing technical support.</span><span class="plist__go">Visit the site →</span></a></li>
-      </ul>
     </div>
   </section>
 
@@ -382,15 +397,15 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
           <p>Clear, fast, mobile-ready sites in your brand.</p>
           <ul><li>Custom design and build</li><li>SEO set up on every page</li><li>Booking and contact forms</li></ul>
           <p class="on">On WordPress, Wix, Squarespace or your preferred platform.</p>
-          <a class="link" href="mailto:rohan@myva.in?subject=I%20need%20a%20website">Email about a website</a>
+          <a class="link" href="#contact" data-plan="Website, not sure which">Ask about a website</a>
         </article>
         <article>
           <div class="shot"><img src="assets/work/glady-800.webp" srcset="assets/work/glady-800.webp 800w, assets/work/glady-1600.webp 1600w" sizes="(max-width:900px) 92vw, 628px" width="800" height="410" loading="lazy" alt="A Shopify store built by MyVA Studio: It's Me Glady"></div>
           <h3>Online stores</h3>
           <p>Shopify stores that turn browsers into buyers, from catalogue to checkout.</p>
           <ul><li>Product and collection setup</li><li>Payments, shipping and currencies</li><li>Subscriptions and bundles</li></ul>
-          <p class="on">On Shopify.</p>
-          <a class="link" href="mailto:rohan@myva.in?subject=I%20need%20an%20online%20store">Email about a store</a>
+          <p class="on">On Shopify. Pictured: It’s Me Glady, not live yet.</p>
+          <a class="link" href="#contact" data-plan="Online store, not sure which">Ask about a store</a>
         </article>
         <article>
           <div class="shot"><img src="assets/work/command-center-800.webp" srcset="assets/work/command-center-800.webp 800w, assets/work/command-center-1600.webp 1600w" sizes="(max-width:900px) 92vw, 420px" width="800" height="372" loading="lazy" alt="A Google Sheets command center built by MyVA Studio (demo data)"></div>
@@ -398,7 +413,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
           <p>Spreadsheets, dashboards and automations that replace scattered tools and manual re-entry.</p>
           <ul><li>Google Sheets dashboards</li><li>CRM and social media sync</li><li>Daily briefing emails and ChatGPT on your own data</li></ul>
           <p class="on">In Google Sheets with Apps Script.</p>
-          <a class="link" href="mailto:rohan@myva.in?subject=I%20need%20a%20business%20system">Email about a system</a>
+          <a class="link" href="#contact" data-plan="Business system, not sure which">Ask about a system</a>
         </article>
       </div>
     </div>
@@ -406,60 +421,17 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 
   <section id="pricing" aria-labelledby="h-price" style="padding-top:0">
     <div class="wrap">
-      <div class="head"><h2 id="h-price">Pricing</h2><p>One-time build fees in USD. You get a fixed quote after a free call.</p></div>
-      <p class="price__gift" data-offer-end="2027-01-02T04:59:59Z"><b>This New Year, gift yourself a website.</b> 15% off our build fee for our first 5 new website or store clients who book by 1 January 2027. Code <b>FIRST15</b>.</p>
-      <div class="price"><div class="price__col"><h3>Websites</h3><div class="pk"><h4>One page</h4><p class="pk__price"><span>From</span> $499</p><p class="pk__for">One page with a contact or order form, ready within 2 days</p></div><div class="pk pk--pop"><h4>Business</h4><p class="pk__price"><span>From</span> $1,200</p><p class="pk__for">Up to 5 pages, SEO setup, booking or contact form</p></div><div class="pk"><h4>Plus</h4><p class="pk__price"><span>From</span> $2,200</p><p class="pk__for">Up to 10 pages, blog and local SEO</p></div></div><div class="price__col"><h3>Online stores</h3><div class="pk"><h4>Launch</h4><p class="pk__price"><span>From</span> $900</p><p class="pk__for">Shopify, up to 25 products, payments and shipping</p></div><div class="pk"><h4>Growth</h4><p class="pk__price"><span>From</span> $1,800</p><p class="pk__for">Up to 100 products, collections and subscriptions</p></div></div><div class="price__col"><h3>Business systems</h3><div class="pk"><h4>Dashboard</h4><p class="pk__price"><span>From</span> $400</p><p class="pk__for">One Google Sheets dashboard or tracker</p></div><div class="pk"><h4>CRM and automation</h4><p class="pk__price"><span>From</span> $1,200</p><p class="pk__for">Data sync and a daily email summary</p></div></div></div>
-      <div class="price price--terms" id="timeline" style="margin-top:var(--s6)"><div class="price__col"><h3>Timeline</h3><div><p><b>One page:</b> within 2 days</p><p><b>2 to 10 pages:</b> 2 to 3 weeks</p><p><b>Online store:</b> 3 to 4 weeks</p><p>Counted from when you approve the demo and we have your 50% payment and content. Time spent waiting for your approvals is not counted.</p></div></div><div class="price__col"><h3>Payment</h3><div><p><b>We meet first,</b> then show you a demo.</p><p><b>50% only if you like the demo.</b></p><p><b>50% at launch,</b> before the site goes live.</p><p>Payments are not refundable.</p></div></div><div class="price__col"><h3>Design changes</h3><div><p><b>2 rounds of changes</b> to the design are included.</p><p>The build starts after you approve the demo.</p></div></div></div>
-      <p class="price__note">Every build includes 30 days of support. After that, an optional care plan is $49 or $99 a month for updates, backups and small changes. Domain, hosting, Shopify plan and apps are billed separately.</p>
+      <div class="head"><h2 id="h-price">Pricing</h2><p>One-time build fees in USD. You get a fixed quote before we start.</p></div>
+      <div class="price"><div class="price__col"><h3>Websites</h3><div class="pk"><h4>One page</h4><p class="pk__price"><span>From</span> $499</p><p class="pk__for">One page with a contact or order form, ready within 2 days</p><a class="btn btn--secondary pk__go" href="#contact" data-plan="One page website, from $499" aria-label="Get started with One page">Get started</a></div><div class="pk pk--pop"><h4>Business</h4><p class="pk__price"><span>From</span> $1,200</p><p class="pk__for">Up to 5 pages, SEO setup, booking or contact form</p><a class="btn pk__go" href="#contact" data-plan="Business website, from $1,200" aria-label="Get started with Business">Get started</a></div><div class="pk"><h4>Plus</h4><p class="pk__price"><span>From</span> $2,200</p><p class="pk__for">Up to 10 pages, blog and local SEO</p><a class="btn btn--secondary pk__go" href="#contact" data-plan="Plus website, from $2,200" aria-label="Get started with Plus">Get started</a></div></div><div class="price__col"><h3>Online stores</h3><div class="pk"><h4>Launch</h4><p class="pk__price"><span>From</span> $900</p><p class="pk__for">Shopify, up to 25 products, payments and shipping</p><a class="btn btn--secondary pk__go" href="#contact" data-plan="Launch online store, from $900" aria-label="Get started with Launch">Get started</a></div><div class="pk"><h4>Growth</h4><p class="pk__price"><span>From</span> $1,800</p><p class="pk__for">Up to 100 products, collections and subscriptions</p><a class="btn btn--secondary pk__go" href="#contact" data-plan="Growth online store, from $1,800" aria-label="Get started with Growth">Get started</a></div></div><div class="price__col"><h3>Business systems</h3><div class="pk"><h4>Dashboard</h4><p class="pk__price"><span>From</span> $400</p><p class="pk__for">One Google Sheets dashboard or tracker</p><a class="btn btn--secondary pk__go" href="#contact" data-plan="Dashboard, from $400" aria-label="Get started with Dashboard">Get started</a></div><div class="pk"><h4>CRM and automation</h4><p class="pk__price"><span>From</span> $1,200</p><p class="pk__for">Data sync and a daily email summary</p><a class="btn btn--secondary pk__go" href="#contact" data-plan="CRM and automation, from $1,200" aria-label="Get started with CRM and automation">Get started</a></div></div></div>
+      <div class="price price--terms" id="timeline" style="margin-top:var(--s6)"><div class="price__col"><h3>Timeline</h3><div><p><b>One page:</b> within 2 days</p><p><b>2 to 10 pages:</b> 2 to 3 weeks</p><p><b>Online store:</b> 3 to 4 weeks</p><p>Counted from when you approve the demo and we have your 50% payment and content. Time spent waiting for your approvals is not counted.</p></div></div><div class="price__col"><h3>Payment</h3><div><p><b>$0 until you approve the design.</b></p><p><b>50% when you approve it,</b> and we start building.</p><p><b>50% at launch,</b> before the site goes live.</p><p>Payments are not refundable, which is why you see the design first.</p></div></div><div class="price__col"><h3>Design changes</h3><div><p><b>2 rounds of changes</b> to the design are included.</p><p>The build starts after you approve the demo.</p></div></div></div>
+      <p class="price__note">Every build includes 30 days of support. After that, an optional care plan is $49 or $99 a month for updates, backups and small changes. Domain, hosting, Shopify plan and apps are billed separately.<span class="price__offer" data-offer-end="2027-01-02T04:59:59Z"> Code FIRST15 takes 15% off the build fee for our first 5 new website or store clients who book a call by 1 January 2027.</span></p>
       <a class="btn" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0sVo5PVwtwB7n4wWdCJzXlbXUyqPAEZduID5yDgxgVaoXBt8LlJVOoidl87JthoUOoLEyzp7ba">Book a free call</a>
-    </div>
-  </section>
-
-  <section id="cases" aria-labelledby="h-cases" style="padding-top:0">
-    <div class="wrap">
-      <div class="head"><h2 id="h-cases">Projects in detail</h2><p>What the client needed, and what we delivered.</p></div>
-      <div class="cases">
-        <article class="case">
-          <figure class="case__media frame" data-moment="picture-develops"><img src="assets/work/fiji-order-1600.webp" srcset="assets/work/fiji-order-800.webp 800w, assets/work/fiji-order-1600.webp 1600w" sizes="(max-width:900px) 92vw, 760px" width="1600" height="902" loading="lazy" alt="Fiji Wildflower Micro Bakery order form with a running total"></figure>
-          <div class="case__text">
-            <span class="label">Website and order form · Fiji Wildflower Micro Bakery</span>
-            <h3>A bakery’s menu, reviews and orders on one page</h3>
-            <ul><li>Image-led single page</li><li>Order form with a running total</li><li>Orders feed the owner’s Google Sheet</li></ul>
-            <a class="link" href="https://fijiwildflowersbakery.com/" rel="noopener">Visit the site</a>
-          </div>
-        </article>
-        <article class="case" id="case-solid">
-          <figure class="case__media frame"><img src="assets/work/solid-home-1600.webp" srcset="assets/work/solid-home-800.webp 800w, assets/work/solid-home-1600.webp 1600w" sizes="(max-width:900px) 92vw, 760px" width="1600" height="822" loading="lazy" alt="Solid Ground Movement home page with a soft photograph and a Book now button"></figure>
-          <div class="case__text">
-            <span class="label">Website and SEO · Solid Ground Movement</span>
-            <h3>A full studio site, built to be found</h3>
-            <ul><li>Multi-page site with booking</li><li>On-page SEO</li><li>Google Business Profile for local search</li></ul>
-            <a class="link" href="https://www.solidgroundmovement.com/" rel="noopener">Visit the site</a>
-          </div>
-        </article>
-        <article class="case" id="case-command">
-          <figure class="case__media frame"><img src="assets/work/command-center-1600.webp" srcset="assets/work/command-center-800.webp 800w, assets/work/command-center-1600.webp 1600w" sizes="(max-width:900px) 92vw, 760px" width="1600" height="744" loading="lazy" alt="Command center dashboard with pipeline, GCI, escrows, call list and Q4 scoreboard (demo data)"></figure>
-          <div class="case__text">
-            <span class="label">Business system · Real estate team · Version 2</span>
-            <h3>A command center that runs the whole business</h3>
-            <ul><li>Lofty CRM, Instagram and Facebook sync on their own</li><li>An 8 AM briefing email with a daily call list</li><li>Ask ChatGPT about the business in plain English (read-only)</li></ul>
-          </div>
-        </article>
-        <article class="case" id="case-glady">
-          <figure class="case__media frame"><img src="assets/work/glady-1600.webp" srcset="assets/work/glady-800.webp 800w, assets/work/glady-1600.webp 1600w" sizes="(max-width:900px) 92vw, 760px" width="1600" height="820" loading="lazy" alt="It's Me Glady online store home page"></figure>
-          <div class="case__text">
-            <span class="label">Online store · It's Me Glady · not live yet</span>
-            <h3>A Shopify store built from scratch</h3>
-            <ul><li>Shopify build from the ground up</li><li>Collections that organize themselves</li><li>Ready to grow with the catalogue</li></ul>
-          </div>
-        </article>
-      </div>
     </div>
   </section>
 
   <section class="why" id="why" aria-labelledby="h-why">
     <div class="wrap"><div class="why__grid">
-      <div class="why__head"><h2 id="h-why">Why MyVA Studio</h2><figure class="why__side frame"><img src="assets/work/bkmuu-800.webp" srcset="assets/work/bkmuu-800.webp 800w, assets/work/bkmuu-1600.webp 1600w" sizes="(max-width:900px) 0px, 480px" width="800" height="425" loading="lazy" alt="BKMUU website home page, built and supported by MyVA Studio"></figure></div>
+      <div class="why__head"><h2 id="h-why">Why MyVA Studio</h2><figure class="why__side frame"><img src="assets/work/fiji-rolls.webp" width="380" height="480" loading="lazy" alt="Sourdough rolls with hibiscus flowers from Fiji Wildflower Micro Bakery, a client site"></figure></div>
       <ul class="rows">
         <li><b>You see it before we build it</b><span>You approve a visual design before any code is written.</span></li>
         <li><b>It is yours completely</b><span>Full ownership, live on your own domain.</span></li>
@@ -494,26 +466,6 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
     </div>
   </section>
 
-  <section id="reviews" class="why" aria-labelledby="h-reviews">
-    <div class="wrap">
-      <div class="head"><h2 id="h-reviews">Client reviews</h2><p>Both reviews are public on our Facebook page.</p></div>
-      <div class="voices">
-        <figure class="voice--lead">
-          <blockquote>
-            <p class="big">“He created an absolutely beautiful website for my bakery, and I honestly couldn’t be happier with the results!”</p>
-            <p class="more">“Rohan made the entire process so easy and stress-free. He took the time to explain every detail, patiently answered all my questions, and kept me informed every step of the way.”</p>
-          </blockquote>
-          <figcaption style="margin-top:var(--s5)"><b>Shal Eshni</b>, Fiji Wildflower Micro Bakery · <a class="link" href="https://www.facebook.com/profile.php?id=100090542427956&amp;sk=reviews" rel="noopener">Read the review on Facebook</a></figcaption>
-        </figure>
-        <figure class="voice--photo"><img src="assets/work/fiji-rolls.webp" width="380" height="480" loading="lazy" alt="Sourdough rolls with hibiscus flowers from Fiji Wildflower Micro Bakery, a client site"></figure>
-        <figure class="voice--side">
-          <blockquote>“He’s made the design experience a breeze. He’s quick to respond, very thoughtful about planning out the process, and delivers on time if not sooner.”</blockquote>
-          <figcaption><b>Sophia Elle</b> · <a class="link" href="https://www.facebook.com/profile.php?id=100090542427956&amp;sk=reviews" rel="noopener">Read the review on Facebook</a></figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
-
   <section id="video" aria-labelledby="h-video">
     <div class="wrap"><div class="video">
       <div class="video__text">
@@ -542,7 +494,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
         <div><h3>What does it cost after the 30 days?</h3><p>Nothing unless you want help. The optional care plan is $49 or $99 a month.</p></div>
         <div><h3>Who will I be working with?</h3><p>Rohan (Deepanshu Dhiman) at MyVA Studio, part of MyVA. <a href="https://www.linkedin.com/in/deepanshu-dhiman-b265281a5/" rel="noopener">See the LinkedIn profile</a>.</p></div>
         <div><h3>What do you need from me?</h3><p>Your approvals and feedback. We handle the rest.</p></div>
-        <div><h3>How long does it take, and how do I pay?</h3><p>A one-page site is ready within 2 days, larger sites in 2 to 3 weeks and stores in 3 to 4 weeks. We meet, show you a demo, and you pay 50% only if you like it, then 50% at launch. Payments are not refundable. See <a href="#timeline">timeline and payment</a>.</p></div>
+        <div><h3>How long does it take, and how do I pay?</h3><p>A one-page site is ready within 2 days, larger sites in 2 to 3 weeks and stores in 3 to 4 weeks. We meet, show you a demo, and you pay nothing until you approve the design. Then it is 50% to start and 50% at launch. Those payments are not refundable. See <a href="#timeline">timeline and payment</a>.</p></div>
         <div><h3>What happens on the first call?</h3><p>It takes 15 minutes. We learn about your business, your goals and what you want the site to do. There is no obligation.</p></div>
       </div>
     </div>
@@ -552,14 +504,34 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
     <div class="wrap">
       <div class="close__grid">
         <div class="close__text">
-          <h2 id="h-close">Tell us what you want to build</h2>
-          <p>Book a free 15-minute call. No obligation and no sales pressure.</p>
-          <div class="row-actions">
-            <a class="btn" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0sVo5PVwtwB7n4wWdCJzXlbXUyqPAEZduID5yDgxgVaoXBt8LlJVOoidl87JthoUOoLEyzp7ba">Book a free call <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5"/></svg></a>
-            <a class="link" href="mailto:rohan@myva.in">Email rohan@myva.in</a>
+          <h2 id="h-close">Get your free demo</h2>
+          <p>Tell us about your business. We reply within 1 business day, and you see your home page design before you pay anything.</p>
+        </div>
+        <div class="ask">
+          <form id="ask" action="mailto:rohan@myva.in" method="post" enctype="text/plain">
+            <div class="ask__two">
+              <label for="ask-name">Your name<input id="ask-name" name="name" type="text" autocomplete="name" required maxlength="80"></label>
+              <label for="ask-biz">Business name<input id="ask-biz" name="business" type="text" autocomplete="organization" required maxlength="120"></label>
+            </div>
+            <label for="ask-email">Email<input id="ask-email" name="email" type="email" autocomplete="email" required maxlength="160"></label>
+            <label for="ask-link"><span>Instagram or current website <i>optional</i></span><input id="ask-link" name="link" type="text" autocapitalize="off" spellcheck="false" maxlength="200"></label>
+            <label for="ask-plan">What do you need?<select id="ask-plan" name="plan"><option value="" selected>Not sure yet</option><optgroup label="Websites"><option>One page website, from $499</option><option>Business website, from $1,200</option><option>Plus website, from $2,200</option><option>Website, not sure which</option></optgroup><optgroup label="Online stores"><option>Launch online store, from $900</option><option>Growth online store, from $1,800</option><option>Online store, not sure which</option></optgroup><optgroup label="Business systems"><option>Dashboard, from $400</option><option>CRM and automation, from $1,200</option><option>Business system, not sure which</option></optgroup></select></label>
+            <label class="ask__trap" aria-hidden="true">Leave this empty<input name="company_fax" type="text" tabindex="-1" autocomplete="off"></label>
+            <button class="btn" type="submit">Get my free demo</button>
+            <p class="ask__note">No card needed. We use your details only to reply to you. <a href="https://myva.in/privacy-policy/">Privacy Policy</a></p>
+            <p class="ask__error" role="alert" hidden></p>
+          </form>
+          <div class="ask__done" id="ask-done" tabindex="-1" hidden>
+            <h3>Thank you. We have your details.</h3>
+            <p>We will email you within 1 business day about your demo.</p>
+            <a class="link" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0sVo5PVwtwB7n4wWdCJzXlbXUyqPAEZduID5yDgxgVaoXBt8LlJVOoidl87JthoUOoLEyzp7ba">Want to talk sooner? Book a free call</a>
           </div>
         </div>
-        <figure class="close__shot frame"><img src="assets/work/solid-service-800.webp" srcset="assets/work/solid-service-800.webp 800w, assets/work/solid-service-1600.webp 1600w" sizes="(max-width:900px) 92vw, 520px" width="800" height="411" loading="lazy" alt="Services page of Solid Ground Movement, a site built by MyVA Studio"></figure>
+        <div class="close__talk">
+          <span>Rather talk first?</span>
+          <a class="link" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0sVo5PVwtwB7n4wWdCJzXlbXUyqPAEZduID5yDgxgVaoXBt8LlJVOoidl87JthoUOoLEyzp7ba">Book a free 15-minute call</a>
+          <a class="link" href="mailto:rohan@myva.in">Email rohan@myva.in</a>
+        </div>
       </div>
     </div>
   </section>
@@ -595,9 +567,9 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
   window.addEventListener('resize',function(){if(innerWidth>1000)set(false)});
 })();
 </script>
+<script src="/ask-form.js" defer></script>
 <script type="module" src="kit/moments/moments.js"></script>
-<script>(function(){var g=document.querySelector('.price__gift');if(g&&Date.now()>Date.parse(g.getAttribute('data-offer-end')))g.remove();})();</script>
-<script src="/offer-popup.js" defer></script>
+<script>(function(){var g=document.querySelector('.price__offer');if(g&&Date.now()>Date.parse(g.getAttribute('data-offer-end')))g.remove();})();</script>
 <script src="/holiday.js?v=3"></script>
 <script src="/offer-bar.js"></script>
 </body>
