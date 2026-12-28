@@ -11,6 +11,12 @@
   var plan=form.elements.plan, btn=form.querySelector('button[type=submit]'), err=form.querySelector('.ask__error');
   function ga(n,p){ if(window.gtag) gtag('event',n,p||{}); }
 
+  // sends one set of answers; the pricing steps use it too
+  window.myvaLead=function(v){
+    var body=new URLSearchParams(); Object.keys(FORM.fields).forEach(function(k){ body.append(FORM.fields[k],v[k]||''); });
+    return fetch(FORM.url,{method:'POST',mode:'no-cors',body:body});
+  };
+
   // a price button picks its package in the form
   document.addEventListener('click',function(e){
     var a=e.target.closest&&e.target.closest('a[data-plan]'); if(!a) return;
@@ -35,8 +41,7 @@
     if(!v.name||!v.business){ (v.name?form.elements.business:form.elements.name).focus(); return; }
     if(!FORM.url){ location.href=mailto(v); return; }
     btn.disabled=true; btn.textContent='Sending…';
-    var body=new URLSearchParams(); Object.keys(v).forEach(function(k){ body.append(FORM.fields[k],v[k]); });
-    fetch(FORM.url,{method:'POST',mode:'no-cors',body:body}).then(function(){
+    window.myvaLead(v).then(function(){
       form.hidden=true; form.style.display='none'; done.hidden=false; done.focus({preventScroll:true}); done.scrollIntoView({block:'nearest'});
       ga('generate_lead',{plan:v.plan});
     }).catch(function(){ fail(v); });

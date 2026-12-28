@@ -257,24 +257,103 @@ footer{border-top:1px solid var(--line);padding:var(--s8) 0 var(--s6)}
   .js .develop:not(.is-on){filter:none;opacity:1}
 }
 
-/* pricing */
-.price{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s5);align-items:start}
-.price__col{display:grid;gap:var(--s4);border-top:1px solid var(--ink);padding-top:var(--s5)}
-.pk{border:1px solid var(--line);border-radius:var(--r-lg);padding:var(--s5)}
-.pk--pop{border:2px solid var(--brand)}
-.pk h4{margin:0;font:500 16px/1.3 var(--font-text)}
-.pk__price{margin:var(--s2) 0;font:400 40px/1 var(--font-display)}
-.pk__price span{font:400 15px/1 var(--font-text);color:var(--muted)}
-.pk__for{font-size:15px;color:var(--muted)}
-.pk__go{width:100%;margin-top:var(--s4);min-height:44px}
+/* pricing: a short path from "what do you need" to a booked call */
+.fn{background:var(--brand);color:var(--on-brand);padding-block:var(--s9)}
+.fn h2{max-width:15ch}
+.fn__top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:var(--s4) var(--s7);margin-bottom:var(--s6)}
+.fn__top p{max-width:34ch;font-size:18px;color:#dbe5f5}
+.fn__box{background:#fff;color:var(--ink);border-radius:16px;overflow:hidden;scroll-margin-top:calc(var(--nav) + 16px)}
+.fn__bar{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--line)}
+.fn__bar button{position:relative;width:100%;min-height:64px;padding:var(--s3) var(--s5);border:0;background:none;color:var(--muted);font:500 16px/1.3 var(--font-text);text-align:left;cursor:pointer}
+.fn__bar button:disabled{cursor:default}
+.fn__bar button::after{content:"";position:absolute;inset:auto 0 -1px 0;height:3px;background:var(--brand);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.fn__bar .is-done button::after,.fn__bar .is-on button::after{transform:none}
+.fn__bar .is-on button,.fn__bar .is-done button{color:var(--ink)}
+.fn__bar .is-done button:hover{color:var(--brand)}
+.fn__step{padding:var(--s7) var(--s6)}
+.fn__step[hidden]{display:none}
+.fn__step>h3{margin-bottom:var(--s5);font-size:clamp(28px,2.6vw,38px);outline:0}
+.fn__kinds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s5)}
+.fn__kinds button{display:flex;flex-direction:column;padding:0;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:inherit;font:inherit;text-align:left;cursor:pointer;overflow:hidden;transition:border-color .2s,transform .25s var(--ease),box-shadow .25s}
+.fn__kinds button:hover{border-color:var(--brand);transform:translateY(-4px);box-shadow:0 14px 30px -16px rgba(4,51,122,.45)}
+.fn__kinds img{width:100%;height:190px;object-fit:cover;object-position:top}
+.fn__kinds span{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:2px var(--s3);padding:var(--s4) var(--s5) var(--s5)}
+.fn__kinds b{font:400 28px/1.15 var(--font-display)}
+.fn__kinds i{grid-column:1;font-style:normal;color:var(--muted)}
+.fn__go{grid-column:2;grid-row:1/3;width:44px;height:44px;border-radius:50%;background:var(--brand) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 10h12M11 5l5 5-5 5'/%3E%3C/svg%3E") center no-repeat}
+.fn__sizes{display:grid;gap:var(--s3)}
+.fn__sizes button{display:grid;grid-template-columns:minmax(0,1fr) auto 44px;align-items:center;gap:var(--s2) var(--s5);width:100%;min-height:92px;padding:var(--s4) var(--s5);border:1px solid var(--line);border-radius:12px;background:var(--bg);color:inherit;font:inherit;text-align:left;cursor:pointer;transition:border-color .2s,background .2s}
+.fn__sizes button:hover{border-color:var(--brand);background:#edf2fa}
+.fn__sizes b{display:block;font:400 27px/1.15 var(--font-display)}
+.fn__sizes i{font-style:normal;font-size:16px;line-height:1.45;color:var(--muted)}
+.fn__sizes em{font:400 40px/1 var(--font-display);text-align:right}
+.fn__sizes em small{margin-right:6px;font:400 15px/1 var(--font-text);color:var(--muted)}
+.fn__sizes .fn__go{grid-column:3;grid-row:auto}
+.fn__sizes .fn__any{min-height:64px;background:none}
+.fn__sizes .fn__any b{font:500 17px/1.3 var(--font-text)}
+.fn__sizes .fn__any .fn__go{grid-column:3}
+.fn__book{display:grid;grid-template-columns:300px minmax(0,1fr);gap:var(--s6);align-items:start}
+.fn__sum h4{margin:0;font:400 28px/1.15 var(--font-display)}
+.fn__sum .p{margin-top:var(--s2);font:400 56px/1 var(--font-display);color:var(--brand)}
+.fn__sum .p small{font:400 15px/1 var(--font-text);color:var(--muted)}
+.fn__sum dl{margin:var(--s5) 0 var(--s4);border-top:1px solid var(--line)}
+.fn__sum dl div{display:flex;justify-content:space-between;gap:var(--s4);padding:var(--s3) 0;border-bottom:1px solid var(--line);font-size:16px}
+.fn__sum dt{color:var(--muted)}.fn__sum dd{margin:0;font-weight:500}
+.fn__sum p{font-size:15px;line-height:1.5;color:var(--muted)}
+.fn__cal{min-height:640px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.fn__cal iframe{display:block;width:100%;height:640px;border:0}
+.fn__alt{margin-top:var(--s4);font-size:16px;color:var(--muted)}
+.fn__form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s5)}
+.fn__form label{display:grid;gap:var(--s2);align-content:start;font-size:16px;font-weight:500}
+.fn__form label i{font-style:normal;font-weight:400;color:var(--muted)}
+.fn__form input{width:100%;min-width:0;min-height:52px;padding:0 var(--s4);font:400 16px/1.3 var(--font-text);color:var(--ink);background:#fff;border:1px solid rgba(26,23,20,.5);border-radius:var(--r)}
+.fn__form .btn,.fn__form p{grid-column:1/-1}
+.fn__form .btn{min-height:56px;font-size:17px}
+.fn__form p{font-size:15px;color:var(--muted)}
+.fn__form .fn__err{color:#9c2b1b;font-weight:500}.fn__err[hidden]{display:none}
+.fn__err button{padding:0;min-height:44px;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}
+.fn__sizes em u{display:block;margin-top:4px;font:500 15px/1.2 var(--font-text);text-decoration:none;color:var(--brand)}
+.fn__trust{list-style:none;margin:var(--s6) 0 0;padding:0;display:flex;flex-wrap:wrap;gap:var(--s2) var(--s6);font-size:17px;font-weight:500}
+.fn__all{margin-top:var(--s6);border-top:1px solid rgba(247,245,241,.3);border-bottom:1px solid rgba(247,245,241,.3)}
+.fn__all summary{min-height:60px;display:flex;align-items:center;justify-content:space-between;font-weight:500;cursor:pointer;list-style:none}
+.fn__all summary::-webkit-details-marker{display:none}
+.fn__all summary::after{content:"+";font:400 30px/1 var(--font-text)}
+.fn__all[open] summary::after{content:"\2212"}
+.fn__lists{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s6);padding:var(--s4) 0 var(--s6)}
+.fn__lists h3{margin-bottom:var(--s3)}
+.fn__lists dl{margin:0}.fn__lists dl div{display:flex;justify-content:space-between;gap:var(--s4);padding:var(--s2) 0;border-top:1px solid rgba(247,245,241,.3)}
+.fn__lists dd{margin:0;white-space:nowrap}
+.fn__lists p{font-size:16px;line-height:1.55;color:#dbe5f5}.fn__lists p+p{margin-top:var(--s2)}
+.fn__lists .wide{grid-column:1/-1;max-width:80ch}
+.fn :focus-visible{outline-color:var(--brand)}.fn>.wrap>:not(.fn__box) :focus-visible,.fn summary:focus-visible{outline-color:#fff}
+@media(max-width:1000px){.fn__book{grid-template-columns:1fr}}
+@media(max-width:760px){
+  .fn{padding-block:var(--s8)}
+  .fn .wrap{width:calc(100% - 32px)}
+  .fn__bar button{min-height:56px;padding:var(--s2) var(--s3);font-size:14px}
+  .fn__step{padding:var(--s6) var(--s4)}
+  .fn__kinds{grid-template-columns:1fr;gap:var(--s3)}
+  .fn__kinds button{flex-direction:row;align-items:stretch}
+  .fn__kinds img{width:96px;height:auto;min-height:96px;flex:none}
+  .fn__kinds span{flex:1;padding:var(--s3) var(--s4)}
+  .fn__kinds b{font-size:25px}
+  .fn__sizes button{grid-template-columns:minmax(0,1fr) auto;padding:var(--s4)}
+  .fn__sizes button>span:first-child{grid-column:1/-1}
+  .fn__sizes em{text-align:left;font-size:38px}
+  .fn__sizes .fn__go{grid-column:2}
+  .fn__sizes .fn__any{grid-template-columns:minmax(0,1fr) auto}
+  .fn__sizes .fn__any>span:first-child{grid-column:1}
+  .fn__lists{grid-template-columns:1fr}
+  .fn__form{grid-template-columns:1fr;gap:var(--s4)}
+  .fn__sum{order:2}
+  .fn__cal iframe{height:720px}
+}
 .me{display:grid;grid-template-columns:280px minmax(0,1fr);gap:var(--s7,48px);align-items:center;max-width:920px}
 .me__photo{width:280px;height:280px;border-radius:50%;background:#fff;object-fit:cover}
 .me h2{margin:0 0 var(--s4)}
 .me p{margin:0 0 var(--s4);max-width:560px}
 .me__links{display:flex;flex-wrap:wrap;gap:var(--s5);align-items:center;margin-bottom:0}
 @media(max-width:700px){.me{grid-template-columns:1fr;gap:var(--s5);justify-items:center;text-align:center}.me__photo{width:220px;height:220px}.me__links{justify-content:center}}
-.price__note{margin:var(--s6) 0 var(--s5);color:var(--muted);font-size:15px;max-width:760px}
-@media(max-width:900px){.price{grid-template-columns:1fr}}
 </style>
 <script>document.documentElement.classList.add("mo-js");setTimeout(function(){document.documentElement.classList.add("mo-safe")},2500)</script>
 <link rel="modulepreload" href="kit/moments/moments.js"><link rel="modulepreload" href="kit/moments/lib.js"><link rel="modulepreload" href="kit/moments/picture-develops/moment.js">
@@ -419,13 +498,55 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
     </div>
   </section>
 
-  <section id="pricing" aria-labelledby="h-price" style="padding-top:0">
+  <section id="pricing" class="fn" aria-labelledby="h-price">
     <div class="wrap">
-      <div class="head"><h2 id="h-price">Pricing</h2><p>One-time build fees in USD. You get a fixed quote before we start.</p></div>
-      <div class="price"><div class="price__col"><h3>Websites</h3><div class="pk"><h4>One page</h4><p class="pk__price"><span>From</span> $499</p><p class="pk__for">One page with a contact or order form, ready within 2 days</p><a class="btn btn--secondary pk__go" href="#contact" data-plan="One page website, from $499" aria-label="Get started with One page">Get started</a></div><div class="pk pk--pop"><h4>Business</h4><p class="pk__price"><span>From</span> $1,200</p><p class="pk__for">Up to 5 pages, SEO setup, booking or contact form</p><a class="btn pk__go" href="#contact" data-plan="Business website, from $1,200" aria-label="Get started with Business">Get started</a></div><div class="pk"><h4>Plus</h4><p class="pk__price"><span>From</span> $2,200</p><p class="pk__for">Up to 10 pages, blog and local SEO</p><a class="btn btn--secondary pk__go" href="#contact" data-plan="Plus website, from $2,200" aria-label="Get started with Plus">Get started</a></div></div><div class="price__col"><h3>Online stores</h3><div class="pk"><h4>Launch</h4><p class="pk__price"><span>From</span> $900</p><p class="pk__for">Shopify, up to 25 products, payments and shipping</p><a class="btn btn--secondary pk__go" href="#contact" data-plan="Launch online store, from $900" aria-label="Get started with Launch">Get started</a></div><div class="pk"><h4>Growth</h4><p class="pk__price"><span>From</span> $1,800</p><p class="pk__for">Up to 100 products, collections and subscriptions</p><a class="btn btn--secondary pk__go" href="#contact" data-plan="Growth online store, from $1,800" aria-label="Get started with Growth">Get started</a></div></div><div class="price__col"><h3>Business systems</h3><div class="pk"><h4>Dashboard</h4><p class="pk__price"><span>From</span> $400</p><p class="pk__for">One Google Sheets dashboard or tracker</p><a class="btn btn--secondary pk__go" href="#contact" data-plan="Dashboard, from $400" aria-label="Get started with Dashboard">Get started</a></div><div class="pk"><h4>CRM and automation</h4><p class="pk__price"><span>From</span> $1,200</p><p class="pk__for">Data sync and a daily email summary</p><a class="btn btn--secondary pk__go" href="#contact" data-plan="CRM and automation, from $1,200" aria-label="Get started with CRM and automation">Get started</a></div></div></div>
-      <div class="price price--terms" id="timeline" style="margin-top:var(--s6)"><div class="price__col"><h3>Timeline</h3><div><p><b>One page:</b> within 2 days</p><p><b>2 to 10 pages:</b> 2 to 3 weeks</p><p><b>Online store:</b> 3 to 4 weeks</p><p>Counted from when you approve the demo and we have your 50% payment and content. Time spent waiting for your approvals is not counted.</p></div></div><div class="price__col"><h3>Payment</h3><div><p><b>$0 until you approve the design.</b></p><p><b>50% when you approve it,</b> and we start building.</p><p><b>50% at launch,</b> before the site goes live.</p><p>Payments are not refundable, which is why you see the design first.</p></div></div><div class="price__col"><h3>Design changes</h3><div><p><b>2 rounds of changes</b> to the design are included.</p><p>The build starts after you approve the demo.</p></div></div></div>
-      <p class="price__note">Every build includes 30 days of support. After that, an optional care plan is $49 or $99 a month for updates, backups and small changes. Domain, hosting, Shopify plan and apps are billed separately.<span class="price__offer" data-offer-end="2027-01-02T04:59:59Z"> Code FIRST15 takes 15% off the build fee for our first 5 new website or store clients who book a call by 1 January 2027.</span></p>
-      <a class="btn" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0sVo5PVwtwB7n4wWdCJzXlbXUyqPAEZduID5yDgxgVaoXBt8LlJVOoidl87JthoUOoLEyzp7ba">Book a free call</a>
+      <div class="fn__top"><h2 id="h-price">See your price and book your free call</h2><p>Two quick choices, your email, and a time that suits you. You pay nothing until you like the design.</p></div>
+      <div class="fn__box" id="fn">
+        <ol class="fn__bar">
+          <li class="is-on"><button type="button" data-step="1">Service</button></li>
+          <li><button type="button" data-step="2" disabled>Price</button></li>
+          <li><button type="button" data-step="3" disabled>Details</button></li>
+          <li><button type="button" data-step="4" disabled>Call time</button></li>
+        </ol>
+        <div class="fn__step" data-panel="1">
+          <h3 tabindex="-1">What do you need?</h3>
+          <div class="fn__kinds"><button type="button" data-kind="web"><img src="assets/work/solid-home-800.webp" loading="lazy" alt=""><span><b>A website</b><i>From $499</i><u class="fn__go"></u></span></button><button type="button" data-kind="store"><img src="assets/work/fiji-rolls.webp" loading="lazy" alt=""><span><b>An online store</b><i>From $900</i><u class="fn__go"></u></span></button><button type="button" data-kind="system"><img src="assets/work/command-center-800.webp" loading="lazy" alt=""><span><b>A business system</b><i>From $400</i><u class="fn__go"></u></span></button></div>
+        </div>
+        <div class="fn__step" data-panel="2" hidden>
+          <h3 tabindex="-1" id="fn-q"></h3>
+          <div class="fn__sizes" id="fn-sizes"></div>
+        </div>
+        <div class="fn__step" data-panel="3" hidden>
+          <h3 tabindex="-1">Who is this for?</h3>
+          <div class="fn__book">
+            <div class="fn__sum" id="fn-sum"></div>
+            <form class="fn__form" id="fn-form">
+              <label for="fn-name">Your name<input id="fn-name" name="name" type="text" autocomplete="name" required maxlength="80"></label>
+              <label for="fn-biz">Business name<input id="fn-biz" name="business" type="text" autocomplete="organization" required maxlength="120"></label>
+              <label for="fn-email">Email<input id="fn-email" name="email" type="email" autocomplete="email" required maxlength="160"></label>
+              <label for="fn-link"><span>Instagram or current website <i>optional</i></span><input id="fn-link" name="link" type="text" autocapitalize="off" spellcheck="false" maxlength="200"></label>
+              <label class="ask__trap" aria-hidden="true">Leave this empty<input name="company_fax" type="text" tabindex="-1" autocomplete="off"></label>
+              <button class="btn" type="submit">Next: pick a call time</button>
+              <p>No card needed. We use your details only to reply to you. <a href="https://myva.in/privacy-policy/">Privacy Policy</a></p>
+              <p class="fn__err" id="fn-err" role="alert" hidden>That did not go through. Please try again, or <button type="button" id="fn-skip">go straight to the calendar</button>.</p>
+            </form>
+          </div>
+        </div>
+        <div class="fn__step" data-panel="4" hidden>
+          <h3 tabindex="-1" id="fn-hi">Pick a time for your free 15-minute call</h3>
+          <div class="fn__cal" id="fn-cal"></div>
+          <p class="fn__alt"><span id="fn-have">No time that works? We have your details and will email you within 1 business day. </span><a class="link" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0sVo5PVwtwB7n4wWdCJzXlbXUyqPAEZduID5yDgxgVaoXBt8LlJVOoidl87JthoUOoLEyzp7ba" target="_blank" rel="noopener">Open the calendar in a new tab</a></p>
+        </div>
+      </div>
+      <ul class="fn__trust"><li>$0 until you approve the design</li><li>2 rounds of design changes</li><li>30 days of support</li><li>You own everything</li></ul>
+      <details class="fn__all" id="timeline"><summary>See all prices and terms</summary>
+        <div class="fn__lists">
+          <div><h3>Websites</h3><dl><div><dt>One page</dt><dd>From $499</dd></div><div><dt>Business, up to 5 pages</dt><dd>From $1,200</dd></div><div><dt>Plus, up to 10 pages</dt><dd>From $2,200</dd></div></dl></div>
+          <div><h3>Online stores</h3><dl><div><dt>Launch, up to 25 products</dt><dd>From $900</dd></div><div><dt>Growth, up to 100 products</dt><dd>From $1,800</dd></div></dl></div>
+          <div><h3>Business systems</h3><dl><div><dt>Dashboard</dt><dd>From $400</dd></div><div><dt>CRM and automation</dt><dd>From $1,200</dd></div></dl></div>
+          <div class="wide"><p>One-time build fees in USD. You get a fixed quote before we start. You pay 50% when you approve the design and 50% at launch, before the site goes live. Payments are not refundable, which is why you see the design first.</p><p>One page is ready within 2 days, 2 to 10 pages in 2 to 3 weeks, an online store in 3 to 4 weeks. That is counted from when you approve the demo and we have your 50% payment and content. Time spent waiting for your approvals is not counted.</p><p>Domain, hosting, Shopify plan and apps are billed separately. After the 30 days of support, an optional care plan is $49 or $99 a month for updates, backups and small changes.</p><p class="price__offer" data-offer-end="2027-01-02T04:59:59Z">Code FIRST15 takes 15% off the build fee for our first 5 new website or store clients who book a call by 1 January 2027.</p></div>
+        </div>
+      </details>
     </div>
   </section>
 
@@ -569,6 +690,55 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 </script>
 <script src="/ask-form.js" defer></script>
 <script type="module" src="kit/moments/moments.js"></script>
+<script>(function(){
+  var D={"web":{"n":"Websites","q":"How big is the website?","any":"Website, not sure which","o":[["One page","One custom page with a contact or order form. Ready within 2 days.",499,"One page website, from $499"],["Business","Up to 5 pages, SEO setup, booking or contact form. Ready in 2 to 3 weeks.",1200,"Business website, from $1,200"],["Plus","Up to 10 pages, blog and local SEO. Ready in 2 to 3 weeks.",2200,"Plus website, from $2,200"]]},"store":{"n":"Online store","q":"How many products do you sell?","any":"Online store, not sure which","o":[["Up to 25 products","Launch store on Shopify, with payments and shipping. Ready in 3 to 4 weeks.",900,"Launch online store, from $900"],["Up to 100 products","Growth store on Shopify, with collections and subscriptions. Ready in 3 to 4 weeks.",1800,"Growth online store, from $1,800"]]},"system":{"n":"Business system","q":"What should it do?","any":"Business system, not sure which","o":[["Show my numbers in one place","One Google Sheets dashboard or tracker.",400,"Dashboard, from $400"],["Connect my tools","CRM and automation: data sync and a daily email summary.",1200,"CRM and automation, from $1,200"]]}};
+  var CAL="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0sVo5PVwtwB7n4wWdCJzXlbXUyqPAEZduID5yDgxgVaoXBt8LlJVOoidl87JthoUOoLEyzp7ba?gv=true";
+  var box=document.getElementById('fn'),kind='web',plan='',loaded=false,f=document.getElementById('fn-form');
+  function $(id){return document.getElementById(id);}
+  function usd(n){return '$'+n.toLocaleString('en-US',{minimumFractionDigits:n%1?2:0});}
+  function calendar(el){el.innerHTML='<iframe title="Choose a time for your free call" src="'+CAL+'"></iframe>';}
+  function go(n,quiet){
+    box.querySelectorAll('[data-panel]').forEach(function(p){p.hidden=+p.dataset.panel!==n;});
+    box.querySelectorAll('.fn__bar li').forEach(function(l,i){l.className=i+1<n?'is-done':i+1===n?'is-on':'';l.firstChild.disabled=i+1>n;if(i+1===n)l.firstChild.setAttribute('aria-current','step');else l.firstChild.removeAttribute('aria-current');});
+    if(quiet)return;
+    box.querySelector('[data-panel="'+n+'"] h3').focus({preventScroll:true});
+    if(box.getBoundingClientRect().top<0||n>2)box.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+    if(window.gtag)gtag('event','price_step',{step:n,kind:kind});
+  }
+  function sizes(k){
+    kind=k;var d=D[k];$('fn-q').textContent=d.q;
+    $('fn-sizes').innerHTML=d.o.map(function(o,i){return '<button type="button" data-i="'+i+'"><span><b>'+o[0]+'</b><i>'+o[1]+'</i></span><em><small>From</small>'+usd(o[2])+'<u>$0 today</u></em><u class="fn__go"></u></button>';}).join('')+'<button type="button" class="fn__any" data-i="-1"><span><b>Not sure yet? Book the call and we will work it out together</b></span><em></em><u class="fn__go"></u></button>';
+    go(2);
+  }
+  function book(i){
+    var d=D[kind],o=d.o[i];
+    plan=o?o[3]:d.any;
+    $('fn-sum').innerHTML=o?'<h4>'+o[3].split(', from')[0]+'</h4><p class="p"><small>From</small> '+usd(o[2])+'</p><dl><div><dt>Today</dt><dd>$0</dd></div><div><dt>When you approve the design</dt><dd>'+usd(o[2]/2)+'</dd></div><div><dt>At launch</dt><dd>'+usd(o[2]/2)+'</dd></div></dl><p>We start your design after the call, and you get a fixed quote before we build. Payments are not refundable, so you see the design first.</p>'
+      :'<h4>'+d.n+'</h4><dl><div><dt>The call</dt><dd>Free</dd></div><div><dt>Your design</dt><dd>$0 to see it</dd></div></dl><p>Tell us what you want to fix. You get a fixed quote before we start.</p>';
+    go(3);
+  }
+  function call(){
+    if(!loaded){loaded=true;calendar($('fn-cal'));}
+    var n=f.elements.name.value.trim().split(/\s+/)[0];
+    $('fn-hi').textContent=(n?'Thanks, '+n+'. ':'')+'Pick a time for your free 15-minute call';
+    go(4);
+  }
+  f.addEventListener('submit',function(e){
+    e.preventDefault();if(f.elements.company_fax.value)return;
+    var v={plan:plan+' (pricing section)'},b=f.querySelector('.btn');
+    ['name','business','email','link'].forEach(function(k){v[k]=f.elements[k].value.trim();});
+    if(!v.name||!v.business){f.elements[v.name?'business':'name'].focus();return;}
+    b.disabled=true;$('fn-err').hidden=true;
+    window.myvaLead(v).then(function(){b.disabled=false;if(window.gtag)gtag('event','generate_lead',{plan:plan});$('fn-have').hidden=false;call();},function(){b.disabled=false;$('fn-err').hidden=false;});
+  });
+  $('fn-skip').addEventListener('click',function(){$('fn-have').hidden=true;call();});
+  box.addEventListener('click',function(e){
+    var b=e.target.closest('button');if(!b)return;
+    if(b.dataset.kind)sizes(b.dataset.kind);
+    else if(b.dataset.i)book(+b.dataset.i);
+    else if(b.dataset.step)go(+b.dataset.step);
+  });
+})();</script>
 <script>(function(){var g=document.querySelector('.price__offer');if(g&&Date.now()>Date.parse(g.getAttribute('data-offer-end')))g.remove();})();</script>
 <script src="/holiday.js?v=3"></script>
 <script src="/offer-bar.js"></script>
